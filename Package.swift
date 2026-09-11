@@ -1,11 +1,11 @@
-// swift-tools-version:5.7
+// swift-tools-version:6.0
 //
 //  Package.swift
 //  CDMarkdownKit
 //
 //  Created by Christopher de Haan on 05/07/2017.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -29,24 +29,38 @@
 import PackageDescription
 
 let package = Package(name: "CDMarkdownKit",
-                      platforms: [.macOS(.v10_13),
-                                  .iOS(.v11),
-                                  .tvOS(.v11),
-                                  .watchOS(.v4)],
+                      platforms: [.iOS(.v13),
+                                  .macOS(.v10_15),
+                                  .tvOS(.v13),
+                                  .watchOS(.v6),
+                                  .visionOS(.v1)],
                       products: [.library(name: "CDMarkdownKit",
+                                          targets: ["CDMarkdownKit"]),
+                                 .library(name: "CDMarkdownKitDynamic",
+                                          type: .dynamic,
                                           targets: ["CDMarkdownKit"])],
+                      dependencies: [
+                          .package(url: "https://github.com/apple/swift-docc-plugin", from: "1.3.0"),
+                      ],
                       targets: [.target(name: "CDMarkdownKit",
                                         path: "Source",
                                         exclude: ["Info.plist"],
+                                        resources: [.process("PrivacyInfo.xcprivacy")],
                                         linkerSettings: [.linkedFramework("Foundation",
                                                                           .when(platforms: [.macOS,
                                                                                             .iOS,
                                                                                             .tvOS,
-                                                                                            .watchOS])),
+                                                                                            .watchOS,
+                                                                                            .visionOS])),
                                                          .linkedFramework("Cocoa",
                                                                           .when(platforms: [.macOS])),
                                                          .linkedFramework("UIKit",
                                                                           .when(platforms: [.iOS,
                                                                                             .tvOS,
-                                                                                            .watchOS]))])],
-                      swiftLanguageVersions: [.v5])
+                                                                                            .watchOS,
+                                                                                            .visionOS]))]),
+                                .testTarget(
+                                    name: "CDMarkdownKitTests",
+                                    dependencies: ["CDMarkdownKit"]
+                                )],
+                      swiftLanguageModes: [.v6])

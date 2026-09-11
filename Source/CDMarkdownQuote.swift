@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 11/7/16.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,24 +25,35 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
 #endif
 
+/// Renders blockquotes using > syntax.
+@MainActor
 open class CDMarkdownQuote: CDMarkdownLevelElement {
 
-    fileprivate static let regex = "^(\\>{1,%@})\\s*(.+)$"
+    fileprivate static let regex = "^[ \\t]*(\\>{1,%@})\\s*(.+)$"
 
+    /// The font for blockquote text.
     open var font: CDFont?
+    /// The maximum nesting level for blockquotes.
     open var maxLevel: Int
+    /// The indicator character or string used for blockquotes.
     open var indicator: String
+    /// The string used for indenting nested blockquote levels.
     open var separator: String
+    /// The text color for blockquotes.
     open var color: CDColor?
+    /// The background color for blockquotes.
     open var backgroundColor: CDColor?
+    /// The paragraph style for blockquotes.
     open var paragraphStyle: NSParagraphStyle?
+    /// The underline color for blockquotes.
     open var underlineColor: CDColor?
+    /// The underline style for blockquotes.
     open var underlineStyle: NSUnderlineStyle?
 
     open var regex: String {
@@ -51,6 +62,7 @@ open class CDMarkdownQuote: CDMarkdownLevelElement {
                       level)
     }
 
+    /// Creates a new blockquote element with optional custom styling.
     public init(font: CDFont? = nil,
                 maxLevel: Int = 0,
                 indicator: String = ">",
@@ -74,11 +86,20 @@ open class CDMarkdownQuote: CDMarkdownLevelElement {
     open func formatText(_ attributedString: NSMutableAttributedString,
                          range: NSRange,
                          level: Int) {
-        var string = (0..<level).reduce("") { (string: String, _: Int) -> String in
-            return "\(string)\(separator)"
+        var string = (0 ..< (level - 1)).reduce("") { (string: String, _: Int) -> String in
+            "\(string)\(separator)"
         }
         string = "\(string)\(indicator) "
         attributedString.replaceCharacters(in: range,
                                            with: string)
+    }
+
+    open func addAttributes(_ attributedString: NSMutableAttributedString,
+                            range: NSRange,
+                            level: Int) {
+        attributedString.addAttributes(attributesForLevel(level - 1), range: range)
+        attributedString.addAttribute(.cdMarkdownIsBlockquote,
+                                      value: true as AnyObject,
+                                      range: range)
     }
 }

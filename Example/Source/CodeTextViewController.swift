@@ -1,10 +1,10 @@
 //
-//  ViewController.swift
+//  CodeTextViewController.swift
 //  iOS Example
 //
 //  Created by Christopher de Haan on 8/2/17.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -28,9 +28,6 @@
 import CDMarkdownKit
 import UIKit
 
-public typealias CDLayoutConstraintAttribute = NSLayoutConstraint.Attribute
-public typealias CDLayoutConstraintRelation = NSLayoutConstraint.Relation
-
 class CodeTextViewController: BaseViewController {
 
     fileprivate var codeTextView: CDMarkdownTextView!
@@ -48,55 +45,23 @@ class CodeTextViewController: BaseViewController {
 
         self.onDefaultParser = { [weak self] in
             // Configure text view
-            self?.codeTextView.roundCodeCorners = true
-            self?.codeTextView.roundSyntaxCorners = true
+            self?.codeTextView.roundAllCorners = true
         }
 
-        // Initialize textContainer and layoutManager for CDMarkdownTextView
-        let textContainer = NSTextContainer(size: self.rect.size)
-        let layoutManager = CDMarkdownLayoutManager()
-        layoutManager.addTextContainer(textContainer)
-
-        // Example initialization of CDMarkdownTextView
-        let codeTextView = CDMarkdownTextView(frame: self.rect,
-                                              textContainer: textContainer,
-                                              layoutManager: layoutManager)
+        // Example initialization of CDMarkdownTextView via the preferred factory
+        let codeTextView = CDMarkdownTextView.makeTextView(frame: self.rect)
         codeTextView.translatesAutoresizingMaskIntoConstraints = false
+        // Links are inert until isSelectable is enabled and a delegate handles taps
+        codeTextView.isSelectable = true
+        codeTextView.delegate = self
         self.view.addSubview(codeTextView)
 
-        // Add constraints so intrinsic content size is set correctly
-        let topConstraint = NSLayoutConstraint(item: codeTextView,
-                                               attribute: CDLayoutConstraintAttribute.top,
-                                               relatedBy: CDLayoutConstraintRelation.equal,
-                                               toItem: self.segmentedControl,
-                                               attribute: CDLayoutConstraintAttribute.bottom,
-                                               multiplier: 1,
-                                               constant: 8)
-        let leadingConstraint = NSLayoutConstraint(item: codeTextView,
-                                                   attribute: CDLayoutConstraintAttribute.leading,
-                                                   relatedBy: CDLayoutConstraintRelation.equal,
-                                                   toItem: codeTextView.superview,
-                                                   attribute: CDLayoutConstraintAttribute.leadingMargin,
-                                                   multiplier: 1,
-                                                   constant: 0)
-        let trailingConstraint = NSLayoutConstraint(item: codeTextView,
-                                                    attribute: CDLayoutConstraintAttribute.trailing,
-                                                    relatedBy: CDLayoutConstraintRelation.equal,
-                                                    toItem: codeTextView.superview,
-                                                    attribute: CDLayoutConstraintAttribute.trailingMargin,
-                                                    multiplier: 1,
-                                                    constant: 0)
-        let bottomConstraint = NSLayoutConstraint(item: self.bottomLayoutGuide,
-                                                  attribute: CDLayoutConstraintAttribute.top,
-                                                  relatedBy: CDLayoutConstraintRelation.equal,
-                                                  toItem: codeTextView,
-                                                  attribute: CDLayoutConstraintAttribute.bottom,
-                                                  multiplier: 1,
-                                                  constant: 20)
-        self.view.addConstraints([topConstraint,
-                                  leadingConstraint,
-                                  trailingConstraint,
-                                  bottomConstraint])
+        NSLayoutConstraint.activate([
+            codeTextView.topAnchor.constraint(equalTo: self.segmentedControl.bottomAnchor, constant: 8),
+            codeTextView.leadingAnchor.constraint(equalTo: self.view.layoutMarginsGuide.leadingAnchor),
+            codeTextView.trailingAnchor.constraint(equalTo: self.view.layoutMarginsGuide.trailingAnchor),
+            codeTextView.bottomAnchor.constraint(equalTo: self.view.safeAreaLayoutGuide.bottomAnchor, constant: -20)
+        ])
 
         self.codeTextView = codeTextView
     }
@@ -104,17 +69,33 @@ class CodeTextViewController: BaseViewController {
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
 
-        self.codeTextView.attributedText = self.configure()
-    }
-
-    override func didReceiveMemoryWarning() {
-        super.didReceiveMemoryWarning()
-        // Dispose of any resources that can be recreated.
+        Task { [weak self] in
+            guard let self else { return }
+            self.codeTextView.attributedText = await self.configure()
+        }
     }
 
     // MARK: - Action Methods
 
     @IBAction private func clickedSegmentedControl(_: UISegmentedControl) {
-        self.codeTextView.attributedText = self.configure()
+        Task { [weak self] in
+            guard let self else { return }
+            self.codeTextView.attributedText = await self.configure()
+        }
+    }
+}
+
+// MARK: - UITextViewDelegate Methods
+
+extension CodeTextViewController: UITextViewDelegate {
+
+    func textView(_: UITextView,
+                  shouldInteractWith url: URL,
+                  in _: NSRange,
+                  interaction _: UITextItemInteraction) -> Bool {
+        UIApplication.shared.open(url,
+                                  options: [:],
+                                  completionHandler: nil)
+        return false
     }
 }

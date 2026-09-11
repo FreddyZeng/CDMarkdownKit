@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 11/7/16.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,32 +25,41 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
 #endif
 
+/// Renders inline links using `[text](url)` syntax.
+@MainActor
 open class CDMarkdownLink: CDMarkdownLinkElement {
 
-    fileprivate static let regex = "[^!{1}]\\[([^\\[]*?)\\]\\(([^\\)]*)\\)"
+    fileprivate static let regex = "(?<![!])\\[([^\\[]*?)\\]\\(([^\\)]*)\\)"
 
+    /// The font for link text.
     open var font: CDFont?
+    /// The text color for links.
     open var color: CDColor?
+    /// The background color for links.
     open var backgroundColor: CDColor?
+    /// The paragraph style for links.
     open var paragraphStyle: NSParagraphStyle?
+    /// The underline color for links.
     open var underlineColor: CDColor?
+    /// The underline style for links.
     open var underlineStyle: NSUnderlineStyle?
 
     open var regex: String {
-        return CDMarkdownLink.regex
+        CDMarkdownLink.regex
     }
 
     open func regularExpression() throws -> NSRegularExpression {
-        return try NSRegularExpression(pattern: regex,
-                                       options: .dotMatchesLineSeparators)
+        try NSRegularExpression(pattern: regex,
+                                options: .dotMatchesLineSeparators)
     }
 
+    /// Creates a new link element with optional custom styling.
     public init(font: CDFont? = nil,
                 color: CDColor? = CDColor.blue,
                 backgroundColor: CDColor? = nil,
@@ -69,8 +78,8 @@ open class CDMarkdownLink: CDMarkdownLinkElement {
                          range: NSRange,
                          link: String) {
         guard let encodedLink = link.addingPercentEncoding(withAllowedCharacters: CharacterSet.urlHostAllowed)
-            else {
-                return
+        else {
+            return
         }
         guard let url = URL(string: link) ?? URL(string: encodedLink) else { return }
 
@@ -83,9 +92,7 @@ open class CDMarkdownLink: CDMarkdownLinkElement {
         guard match.numberOfRanges == 3 else { return }
 
         let nsString = attributedString.string as NSString
-        let linkStartInResult = nsString.range(of: "(",
-                                               options: .backwards,
-                                               range: match.range).location
+        let linkStartInResult = match.nsRange(atIndex: 2).location - 1
         let linkRange = NSRange(location: linkStartInResult,
                                 length: match.range.length + match.range.location - linkStartInResult - 1)
         let linkURLString = nsString.substring(with: NSRange(location: linkRange.location + 1,
@@ -98,10 +105,10 @@ open class CDMarkdownLink: CDMarkdownLinkElement {
 
         // deleting leading markdown
         // needs to be called before formattingBlock to provide a stable range
-        attributedString.deleteCharacters(in: NSRange(location: match.range.location + 1,
+        attributedString.deleteCharacters(in: NSRange(location: match.range.location,
                                                       length: 1))
-        let formatRange = NSRange(location: match.range.location + 1,
-                                  length: linkStartInResult - match.range.location - 3)
+        let formatRange = NSRange(location: match.range.location,
+                                  length: linkStartInResult - match.range.location - 2)
 
         formatText(attributedString,
                    range: formatRange,

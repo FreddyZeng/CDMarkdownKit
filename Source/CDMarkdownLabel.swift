@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 12/14/16.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -27,379 +27,268 @@
 
 #if os(iOS)
 
-import SafariServices
+    import SafariServices
 
 #endif
 
-#if os(iOS) || os(tvOS)
+#if os(iOS) || os(tvOS) || os(visionOS)
 
-import UIKit
+    import UIKit
 
-public protocol CDMarkdownLabelDelegate: AnyObject {
-    func didSelect(_ url: URL)
-}
-
-typealias URLRange = (url: URL, range: NSRange)
-
-open class CDMarkdownLabel: UILabel {
-
-    open var customLayoutManager: CDMarkdownLayoutManager!
-    open var customTextContainer: NSTextContainer!
-    open var customTextStorage: NSTextStorage!
-    open weak var delegate: CDMarkdownLabelDelegate?
-    open var roundAllCorners: Bool = false {
-        didSet {
-            if let layoutManager = self.customLayoutManager {
-                layoutManager.roundAllCorners = roundAllCorners
-            }
-        }
-    }
-    open var roundCodeCorners: Bool = false {
-        didSet {
-            if let layoutManager = self.customLayoutManager {
-                layoutManager.roundCodeCorners = roundCodeCorners
-            }
-        }
-    }
-    open var roundSyntaxCorners: Bool = false {
-        didSet {
-            if let layoutManager = self.customLayoutManager {
-                layoutManager.roundSyntaxCorners = roundSyntaxCorners
-            }
-        }
+    /// Delegate for handling link selection events in ``CDMarkdownLabel``.
+    public protocol CDMarkdownLabelDelegate: AnyObject {
+        /// Called when a user taps a link in the label.
+        ///
+        /// - Parameter url: The URL of the link that was selected.
+        ///
+        /// Implement this method to handle link navigation, e.g., opening a Safari view controller
+        /// or pushing a web view onto the navigation stack.
+        func didSelect(_ url: URL)
     }
 
-    open override var frame: CGRect {
-        get {
-            return super.frame
-        }
-        set {
-            super.frame = newValue
-            if let textContainer = self.customTextContainer {
-                textContainer.size = self.bounds.size
-            }
-        }
-    }
-    open override var bounds: CGRect {
-        get {
-            return super.bounds
-        }
-        set {
-            super.bounds = newValue
-            if let textContainer = self.customTextContainer {
-                textContainer.size = self.bounds.size
-            }
-        }
-    }
-    open override var attributedText: NSAttributedString! {
-        get {
-            return super.attributedText
-        }
-        set {
-            if self.customTextContainer != nil,
-                let layoutManager = self.customLayoutManager {
-                self.parseTextAndExtractURLRanges(newValue)
-                self.customTextStorage = NSTextStorage(attributedString: newValue)
-                self.customTextStorage.addLayoutManager(layoutManager)
-                layoutManager.textStorage = self.customTextStorage
-            }
-            self.setNeedsDisplay()
-        }
-    }
+    typealias URLRange = (url: URL, range: NSRange)
 
-    private var selectedURLRange: URLRange?
-    private lazy var urlRanges = [URLRange]()
+    /// A `UILabel` subclass that renders styled Markdown text with clickable links.
+    ///
+    /// Use ``CDMarkdownLabel`` to display Markdown-formatted text with automatic link handling.
+    /// Set ``attributedText`` with an ``NSAttributedString`` produced by ``CDMarkdownParser``
+    /// to display parsed Markdown. Links trigger ``CDMarkdownLabelDelegate`` callbacks.
+    @MainActor
+    open class CDMarkdownLabel: UILabel {
 
-    public override init(frame: CGRect) {
-        super.init(frame: frame)
-        self.configure()
-    }
+        /// The custom layout manager used for rendering with rounded-corner backgrounds.
+        open var customLayoutManager: CDMarkdownLayoutManager!
 
-    public required init?(coder aDecoder: NSCoder) {
-        super.init(coder: aDecoder)
-        self.configure()
-    }
+        /// The custom text container that manages text layout dimensions and line properties.
+        open var customTextContainer: NSTextContainer!
 
-    open override func layoutSubviews() {
-        super.layoutSubviews()
+        /// The custom text storage that holds the attributed text and layout information.
+        open var customTextStorage: NSTextStorage!
 
-        self.customTextContainer.size = self.bounds.size
-    }
-
-    open func configure() {
-        self.isUserInteractionEnabled = true
-
-        self.customLayoutManager = CDMarkdownLayoutManager()
-
-        if let textContainer = self.customTextContainer {
-            self.customLayoutManager.addTextContainer(textContainer)
-        } else {
-            self.customTextContainer = NSTextContainer()
-            self.customTextContainer.lineFragmentPadding = 0
-            self.customTextContainer.maximumNumberOfLines = self.numberOfLines
-            self.customTextContainer.lineBreakMode = self.lineBreakMode
-            self.customTextContainer.size = self.frame.size
-
-            self.customLayoutManager.addTextContainer(self.customTextContainer)
-        }
-    }
-
-    // MARK: - Layout And Rendering
-
-    open override func textRect(forBounds bounds: CGRect,
-                                limitedToNumberOfLines numberOfLines: Int) -> CGRect {
-        // Use our text container to calculate the bounds required. First save our
-        // current text container setup
-        let savedTextContainerSize = self.customTextContainer.size
-        let savedTextContainerNumberOfLines = self.customTextContainer.maximumNumberOfLines
-        // Apply the new potential bounds and number of lines
-        self.customTextContainer.size = self.bounds.size
-        self.customTextContainer.maximumNumberOfLines = numberOfLines
-        // Measure the text with the new state
-        var textBounds = self.customLayoutManager.usedRect(for: self.customTextContainer)
-        // Position the bounds and round up the size for good measure
-        textBounds.origin = bounds.origin
-        textBounds.size.width = ceil(bounds.width)
-        textBounds.size.height = ceil(bounds.height)
-        // Take verical alignment into account
-        if textBounds.size.height < bounds.size.height {
-            let offsetY = (bounds.height - textBounds.size.height) / 2
-            textBounds.origin.y += offsetY
-        }
-        // Restore the old container state before we exit under any circumstances
-        self.customTextContainer.size = savedTextContainerSize
-        self.customTextContainer.maximumNumberOfLines = savedTextContainerNumberOfLines
-
-        return textBounds
-    }
-
-    open override func drawText(in rect: CGRect) {
-        // Calculate the offset of the text in the view
-        let glyphRange = self.customLayoutManager.glyphRange(for: self.customTextContainer)
-        let glyphsPosition = self.calculateGlyphsPositionInView()
-        // Drawing code
-        self.customLayoutManager.drawBackground(forGlyphRange: glyphRange,
-                                                at: glyphsPosition)
-        self.customLayoutManager.drawGlyphs(forGlyphRange: glyphRange,
-                                            at: glyphsPosition)
-    }
-
-    private func calculateGlyphsPositionInView() -> CGPoint {
-        // Returns the XY offset of the range of glyphs from the view's origin
-        var textOffset = CGPoint.zero
-
-        var textBounds = self.customLayoutManager.usedRect(for: self.customTextContainer)
-
-        textBounds.size.width = ceil(textBounds.width)
-        textBounds.size.height = ceil(textBounds.height)
-
-        if textBounds.size.height < self.bounds.size.height {
-            let paddingHeight = (self.bounds.height - textBounds.size.height) / 2
-            textOffset.y = paddingHeight
+        /// Bundles the three objects that make up the TextKit 2 stack, so every dispatch site
+        /// checks one thing instead of independently downcasting whichever of the three it
+        /// happens to need — the previous split let the objects drift out of sync with each
+        /// other. Internal (not `private`) so tests can inspect its fields via `@testable import`.
+        @available(iOS 16.0, tvOS 16.0, *)
+        internal struct TK2Stack {
+            let contentStorage: NSTextContentStorage
+            let layoutManager: NSTextLayoutManager
+            let delegate: CDMarkdownTextLayoutDelegate
         }
 
-        return textOffset
-    }
+        /// Holds a `TK2Stack` on iOS/tvOS 16+. Type-erased to `Any?` so the property can exist
+        /// unconditionally (the stack type itself is `@available`). Internal (not `private`) so
+        /// tests can inspect and force TextKit 2 wiring via `@testable import`.
+        internal var tk2Stack: Any?
 
-    // MARK: - UI Responder Methods
+        /// Delegate that receives callbacks when links in the label are tapped.
+        /// Set this to handle link navigation, e.g., opening URLs in Safari.
+        open weak var delegate: CDMarkdownLabelDelegate?
 
-    open override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
-        guard let touch = touches.first else { return }
-        if self.onTouch(touch) { return }
-        super.touchesBegan(touches, with: event)
-    }
+        /// The parser used to render markdown text. Set this before assigning markdown text.
+        /// Used to apply accessibility annotations to the attributed text.
+        open weak var markdownParser: CDMarkdownParser?
 
-    open override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {
-        guard let touch = touches.first else { return }
-        if self.onTouch(touch) { return }
-        super.touchesMoved(touches, with: event)
-    }
-
-    open override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
-        guard let touch = touches.first else { return }
-        _ = self.onTouch(touch)
-        super.touchesCancelled(touches, with: event)
-    }
-
-    open override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
-        guard let touch = touches.first else { return }
-        if self.onTouch(touch) { return }
-        super.touchesEnded(touches, with: event)
-    }
-
-    // MARK: - Private Methods
-
-    private func displayActionController(forUrl url: URL) {
-        var parentViewController: UIViewController?
-        var parentResponder: UIResponder? = self
-        while parentResponder != nil {
-            parentResponder = parentResponder!.next
-            if let viewController = parentResponder as? UIViewController {
-                parentViewController = viewController
-            }
-        }
-
-        let actionController = UIAlertController(title: nil,
-                                                 message: nil,
-                                                 preferredStyle: .actionSheet)
-
-        actionController.addAction(UIAlertAction(title: "Open",
-                                                 style: .default,
-                                                 handler: { _ in
-                                                    if let delegate = self.delegate {
-                                                        delegate.didSelect(url)
-                                                    }
-        }))
-#if os(iOS) && !targetEnvironment(macCatalyst)
-        if SSReadingList.supportsURL(url) {
-            actionController.addAction(UIAlertAction(title: "Add to Reading List",
-                                                     style: .default,
-                                                     handler: { _ in
-                                                        do {
-                                                            try SSReadingList.default()?.addItem(with: url,
-                                                                                                 title: nil,
-                                                                                                 previewText: nil)
-                                                        } catch {
-                                                            print("Error adding item to reading list.")
-                                                        }
-            }))
-        }
-        actionController.addAction(UIAlertAction(title: "Copy",
-                                                 style: .default,
-                                                 handler: { _ in
-                                                    UIPasteboard.general.string = url.absoluteString
-        }))
-        actionController.addAction(UIAlertAction(title: "Share...",
-                                                 style: .default,
-                                                 handler: { _ in
-                                                    let activityViewController = UIActivityViewController(activityItems: [url],
-                                                                                                          applicationActivities: [])
-                                                    if parentViewController != nil {
-                                                        activityViewController.dismiss(animated: true,
-                                                                                       completion: nil)
-                                                        parentViewController?.present(activityViewController,
-                                                                                      animated: true,
-                                                                                      completion: nil)
-                                                    }
-        }))
-#endif
-        actionController.addAction(UIAlertAction(title: "Cancel",
-                                                 style: .cancel,
-                                                 handler: nil))
-
-        if parentViewController != nil {
-            parentViewController?.present(actionController,
-                                          animated: true,
-                                          completion: nil)
-        }
-    }
-
-    private func onTouch(_ touch: UITouch) -> Bool {
-        let location = touch.location(in: self)
-        var avoidSuperCall = false
-
-        switch touch.phase {
-        case .began,
-             .moved:
-            if let urlRange = self.urlRange(at: location) {
-                if urlRange.range.location != self.selectedURLRange?.range.location || urlRange.range.length != self.selectedURLRange?.range.length {
-                    self.selectedURLRange = urlRange
+        /// When `true`, all background color regions (code blocks, syntax blocks, etc.) are drawn with rounded corners.
+        /// When `false` (default), backgrounds are drawn as rectangles. Set to `true` for a softer appearance.
+        open var roundAllCorners: Bool = false {
+            didSet {
+                if #available(iOS 16.0, tvOS 16.0, *),
+                   let stack = tk2Stack as? TK2Stack {
+                    stack.delegate.roundAllCorners = roundAllCorners
+                } else {
+                    if let layoutManager = self.customLayoutManager {
+                        layoutManager.roundAllCorners = roundAllCorners
+                    }
                 }
-                avoidSuperCall = true
+                setNeedsDisplay()
+            }
+        }
+
+        override open var frame: CGRect {
+            get {
+                super.frame
+            }
+            set {
+                super.frame = newValue
+                if let textContainer = self.customTextContainer {
+                    textContainer.size = self.bounds.size
+                }
+            }
+        }
+        override open var bounds: CGRect {
+            get {
+                super.bounds
+            }
+            set {
+                super.bounds = newValue
+                if let textContainer = self.customTextContainer {
+                    textContainer.size = self.bounds.size
+                }
+            }
+        }
+        override open var attributedText: NSAttributedString! {
+            get {
+                super.attributedText
+            }
+            set {
+                super.attributedText = newValue
+                guard let newValue else {
+                    urlRanges.removeAll()
+                    if #available(iOS 16.0, tvOS 16.0, *),
+                       let stack = tk2Stack as? TK2Stack {
+                        stack.contentStorage.textStorage?.setAttributedString(NSAttributedString())
+                    } else if let customTextStorage {
+                        customTextStorage.setAttributedString(NSAttributedString())
+                    }
+                    #if os(iOS) || os(visionOS)
+                        self.accessibilityAttributedLabel = nil
+                    #endif
+                    setNeedsDisplay()
+                    return
+                }
+
+                parseTextAndExtractURLRanges(newValue)
+
+                if #available(iOS 16.0, tvOS 16.0, *),
+                   let stack = tk2Stack as? TK2Stack {
+                    if let textStorage = stack.contentStorage.textStorage {
+                        textStorage.setAttributedString(newValue)
+                    } else {
+                        let textStorage = NSTextStorage(attributedString: newValue)
+                        stack.contentStorage.textStorage = textStorage
+                    }
+                } else if customTextContainer != nil,
+                          let layoutManager = customLayoutManager {
+                    customTextStorage = NSTextStorage(attributedString: newValue)
+                    customTextStorage.addLayoutManager(layoutManager)
+                }
+
+                #if os(iOS) || os(visionOS)
+                    if let parser = markdownParser {
+                        self.accessibilityAttributedLabel = parser.accessibilityAttributedString(from: newValue)
+                    }
+                #endif
+
+                setNeedsDisplay()
+            }
+        }
+
+        /// Not private: `onTouch` reads/writes this from CDMarkdownLabel+LinkInteraction.swift.
+        internal var selectedURLRange: URLRange?
+        /// Internal (not `private`) so tests can assert on extracted link ranges via `@testable import`.
+        internal lazy var urlRanges = [URLRange]()
+
+        override public init(frame: CGRect) {
+            super.init(frame: frame)
+            self.configure()
+        }
+
+        public required init?(coder aDecoder: NSCoder) {
+            super.init(coder: aDecoder)
+            self.configure()
+        }
+
+        override open func layoutSubviews() {
+            super.layoutSubviews()
+
+            self.customTextContainer.size = self.bounds.size
+        }
+
+        /// Configures the label's custom layout manager, text container, and text storage.
+        ///
+        /// Called automatically during initialization. On iOS 16+, this uses TextKit 2 with
+        /// ``CDMarkdownTextLayoutDelegate``. On iOS 15, this uses TextKit 1 with ``CDMarkdownLayoutManager``.
+        open func configure() {
+            isUserInteractionEnabled = true
+
+            if #available(iOS 16.0, tvOS 16.0, *) {
+                configureTK2()
             } else {
-                self.selectedURLRange = nil
-            }
-        case .ended:
-            guard let selectedRange = self.selectedURLRange else { return avoidSuperCall }
-
-            self.displayActionController(forUrl: selectedRange.url)
-
-            let when = DispatchTime.now() + Double(Int64(0.25 * Double(NSEC_PER_SEC))) / Double(NSEC_PER_SEC)
-            DispatchQueue.main.asyncAfter(deadline: when) {
-                self.selectedURLRange = nil
-            }
-            avoidSuperCall = true
-        case .cancelled:
-            self.selectedURLRange = nil
-        case .stationary:
-            break
-        default:
-            break
-        }
-
-        return avoidSuperCall
-    }
-
-    private func parseTextAndExtractURLRanges(_ attrString: NSAttributedString) {
-
-        attrString.enumerateLinkAttribute(in: NSRange(location: 0,
-                                                      length: attrString.length),
-                                          options: [.longestEffectiveRangeNotRequired]) { value, range, _ in
-
-                                            if let value = value as? NSURL,
-                                                let urlString = value.absoluteString,
-                                                let url = URL(string: urlString) {
-                                                self.urlRanges.append((url, range))
-                                            }
-        }
-    }
-
-    private func urlRange(at location: CGPoint) -> URLRange? {
-        guard self.customTextStorage.length > 0 else { return nil }
-
-        let correctLocation = location
-        let boundingRect = customLayoutManager.boundingRect(forGlyphRange: NSRange(location: 0,
-                                                                                   length: self.customTextStorage.length),
-                                                            in: self.customTextContainer)
-
-        guard boundingRect.contains(correctLocation) else { return nil }
-
-        let index = self.customLayoutManager.glyphIndex(for: correctLocation,
-                                                        in: self.customTextContainer)
-
-        for urlRange in urlRanges {
-            if index >= urlRange.range.location && index <= urlRange.range.location + urlRange.range.length {
-                return urlRange
+                configureTK1()
             }
         }
 
-        return nil
+        // MARK: - Layout And Rendering
+
+        override open func textRect(forBounds bounds: CGRect,
+                                    limitedToNumberOfLines numberOfLines: Int) -> CGRect {
+            // Use our text container to calculate the bounds required. First save our
+            // current text container setup
+            let savedTextContainerSize = self.customTextContainer.size
+            let savedTextContainerNumberOfLines = self.customTextContainer.maximumNumberOfLines
+            // Apply the new potential bounds and number of lines
+            self.customTextContainer.size = self.bounds.size
+            self.customTextContainer.maximumNumberOfLines = numberOfLines
+            // Measure the text with the new state
+            var textBounds: CGRect
+            if #available(iOS 16.0, tvOS 16.0, *), let tk2 = (tk2Stack as? TK2Stack)?.layoutManager {
+                tk2.ensureLayout(for: tk2.documentRange)
+                textBounds = .zero
+                enumerateTK2Fragments(tk2) { fragment in
+                    textBounds = textBounds.union(fragment.layoutFragmentFrame)
+                    return true
+                }
+            } else {
+                textBounds = self.customLayoutManager.usedRect(for: self.customTextContainer)
+            }
+            // Position the bounds and round up the size for good measure
+            textBounds.origin = bounds.origin
+            textBounds.size.width = ceil(bounds.width)
+            textBounds.size.height = ceil(bounds.height)
+            // Take verical alignment into account
+            if textBounds.size.height < bounds.size.height {
+                let offsetY = (bounds.height - textBounds.size.height) / 2
+                textBounds.origin.y += offsetY
+            }
+            // Restore the old container state before we exit under any circumstances
+            self.customTextContainer.size = savedTextContainerSize
+            self.customTextContainer.maximumNumberOfLines = savedTextContainerNumberOfLines
+
+            return textBounds
+        }
+
+        override open func drawText(in rect: CGRect) {
+            if #available(iOS 16.0, tvOS 16.0, *),
+               let stack = tk2Stack as? TK2Stack {
+                drawTextTK2(in: rect, layoutManager: stack.layoutManager)
+            } else {
+                drawTextTK1(in: rect)
+            }
+        }
+
+        // MARK: - UI Responder Methods
+
+        override open func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+            guard let touch = touches.first else { return }
+            if self.onTouch(touch) {
+                return
+            }
+            super.touchesBegan(touches, with: event)
+        }
+
+        override open func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {
+            guard let touch = touches.first else { return }
+            if self.onTouch(touch) {
+                return
+            }
+            super.touchesMoved(touches, with: event)
+        }
+
+        override open func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
+            guard let touch = touches.first else { return }
+            _ = self.onTouch(touch)
+            super.touchesCancelled(touches, with: event)
+        }
+
+        override open func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
+            guard let touch = touches.first else { return }
+            if self.onTouch(touch) {
+                return
+            }
+            super.touchesEnded(touches, with: event)
+        }
+
     }
-}
-
-// MARK: - LayoutManagerDelegate Methods
-
-extension CDMarkdownLabel: NSLayoutManagerDelegate {
-    public func layoutManager(_ layoutManager: NSLayoutManager,
-                              shouldBreakLineByWordBeforeCharacterAt charIndex: Int) -> Bool {
-        var range = NSRange()
-        // Don't allow line breaks on URL's
-
-        let linkURL = layoutManager.textStorage?.linkAttribute(at: charIndex,
-                                                               effectiveRange: &range)
-
-        return !((linkURL != nil) && (charIndex > range.location) && (charIndex <= NSMaxRange(range)))
-    }
-}
-
-// MARK: - UIGestureRecognizerDelegate Methods
-
-extension CDMarkdownLabel: UIGestureRecognizerDelegate {
-
-    public func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer,
-                                  shouldRecognizeSimultaneouslyWith otherGestureRecognizer: UIGestureRecognizer) -> Bool {
-        return true
-    }
-
-    public func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer,
-                                  shouldRequireFailureOf otherGestureRecognizer: UIGestureRecognizer) -> Bool {
-        return true
-    }
-
-    public func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer,
-                                  shouldBeRequiredToFailBy otherGestureRecognizer: UIGestureRecognizer) -> Bool {
-        return true
-    }
-}
 
 #endif

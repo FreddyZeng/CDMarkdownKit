@@ -1,10 +1,10 @@
 //
-//  UIFont+CDMarkdownKit.swift
+//  CDFont+CDMarkdownKit.swift
 //  CDMarkdownKit
 //
 //  Created by Christopher de Haan on 11/7/16.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,7 +25,7 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
@@ -33,38 +33,55 @@
 
 internal extension CDFont {
 
-#if os(macOS)
+    #if os(macOS)
 
-    func bold() -> CDFont {
-        return NSFontManager.shared.convert(self,
-                                           toHaveTrait: .boldFontMask)
+        func bold() -> CDFont {
+            NSFontManager.shared.convert(self,
+                                         toHaveTrait: .boldFontMask)
+        }
+
+        func italic() -> CDFont {
+            NSFontManager.shared.convert(self,
+                                         toHaveTrait: .italicFontMask)
+        }
+
+        func withSize(_ fontSize: CGFloat) -> CDFont {
+            NSFontManager.shared.convert(self,
+                                         toSize: fontSize)
+        }
+
+    #else
+
+        private func withTraits(_ traits: CDFontDescriptorSymbolicTraits...) -> CDFont {
+            guard let descriptor = fontDescriptor.withSymbolicTraits(CDFontDescriptorSymbolicTraits(traits)) else {
+                return self
+            }
+            return CDFont(descriptor: descriptor, size: self.pointSize)
+        }
+
+        func bold() -> CDFont {
+            withTraits(.traitBold)
+        }
+
+        func italic() -> CDFont {
+            withTraits(.traitItalic)
+        }
+
+    #endif
+
+    var isBold: Bool {
+        #if os(macOS)
+            return NSFontManager.shared.traits(of: self).contains(.boldFontMask)
+        #else
+            return fontDescriptor.symbolicTraits.contains(.traitBold)
+        #endif
     }
 
-    func italic() -> CDFont {
-        return NSFontManager.shared.convert(self,
-                                            toHaveTrait: .italicFontMask)
+    var isItalic: Bool {
+        #if os(macOS)
+            return NSFontManager.shared.traits(of: self).contains(.italicFontMask)
+        #else
+            return fontDescriptor.symbolicTraits.contains(.traitItalic)
+        #endif
     }
-
-    func withSize(_ fontSize: CGFloat) -> CDFont {
-        return NSFontManager.shared.convert(self,
-                                            toSize: fontSize)
-    }
-
-#else
-
-    private func withTraits(_ traits: CDFontDescriptorSymbolicTraits...) -> CDFont {
-        let descriptor = fontDescriptor.withSymbolicTraits(CDFontDescriptorSymbolicTraits(traits))
-        return CDFont(descriptor: descriptor!,
-                      size: self.pointSize)
-    }
-
-    func bold() -> CDFont {
-        return withTraits(.traitBold)
-    }
-
-    func italic() -> CDFont {
-        return withTraits(.traitItalic)
-    }
-
-#endif
 }

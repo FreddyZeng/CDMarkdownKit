@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 11/30/18.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,7 +25,7 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
@@ -34,6 +34,6 @@
 internal extension NSTextCheckingResult {
 
     func nsRange(atIndex index: Int) -> NSRange {
-        return self.range(at: index)
+        self.range(at: index)
     }
 }

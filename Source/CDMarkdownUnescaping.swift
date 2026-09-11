@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 11/7/16.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,31 +25,34 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
 #endif
 
+@MainActor
 open class CDMarkdownUnescaping: CDMarkdownElement {
 
-    fileprivate static let regex = "\\\\[0-9a-z]{4}"
+    fileprivate static let regex = "(?:\\\\[0-9a-z]{4})+"
 
     open var regex: String {
-        return CDMarkdownUnescaping.regex
+        CDMarkdownUnescaping.regex
     }
 
     open func regularExpression() throws -> NSRegularExpression {
-        return try NSRegularExpression(pattern: regex,
-                                       options: .dotMatchesLineSeparators)
+        try NSRegularExpression(pattern: regex,
+                                options: .dotMatchesLineSeparators)
     }
 
     open func match(_ match: NSTextCheckingResult,
                     attributedString: NSMutableAttributedString) {
-        let range = NSRange(location: match.range.location + 1,
-                            length: 4)
-        let matchString = attributedString.attributedSubstring(from: range).string
-        guard let unescapedString = matchString.unescapeUTF16() else { return }
+        // May span multiple consecutive "\xxxx" groups (e.g. both halves of a surrogate
+        // pair); strip the backslashes and decode all the hex digits together so
+        // String(utf16CodeUnits:count:) can recombine a valid pair correctly.
+        let matchString = attributedString.attributedSubstring(from: match.range).string
+        let hexOnly = matchString.replacingOccurrences(of: "\\", with: "")
+        guard let unescapedString = hexOnly.unescapeUTF16() else { return }
         attributedString.replaceCharacters(in: match.range,
                                            with: unescapedString)
     }

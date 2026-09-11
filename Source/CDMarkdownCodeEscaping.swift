@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 11/7/16.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,23 +25,24 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
 #endif
 
+@MainActor
 open class CDMarkdownCodeEscaping: CDMarkdownElement {
 
     fileprivate static let regex = "(?<!\\\\)(?:\\\\\\\\)*+(`+)(.*?[^`].*?)(\\1)(?!`)"
 
     open var regex: String {
-        return CDMarkdownCodeEscaping.regex
+        CDMarkdownCodeEscaping.regex
     }
 
     open func regularExpression() throws -> NSRegularExpression {
-        return try NSRegularExpression(pattern: regex,
-                                       options: .dotMatchesLineSeparators)
+        try NSRegularExpression(pattern: regex,
+                                options: .dotMatchesLineSeparators)
     }
 
     open func match(_ match: NSTextCheckingResult,
@@ -55,8 +56,8 @@ open class CDMarkdownCodeEscaping: CDMarkdownElement {
             .map { (value: UInt16) -> String in String(format: "%04x",
                                                        value) }
             .reduce("") { (string: String, character: String) -> String in
-                return "\(string)\(character)"
-        }
+                "\(string)\(character)"
+            }
         attributedString.replaceCharacters(in: range,
                                            with: escapedString)
     }

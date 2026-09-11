@@ -11,6 +11,110 @@
 		5F0AD09621063D36007B718F /* CDImage+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0AD09421063D36007B718F /* CDImage+CDMarkdownKit.swift */; };
 		5F0AD09721063D36007B718F /* CDImage+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0AD09421063D36007B718F /* CDImage+CDMarkdownKit.swift */; };
 		5F0AD09821063D36007B718F /* CDImage+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0AD09421063D36007B718F /* CDImage+CDMarkdownKit.swift */; };
+		5F11F44F2FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44E2FCC6707003A1AFB /* CDMarkdownNSTextView.swift */; };
+		5F11F4502FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44D2FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift */; };
+		5F11F4512FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44C2FCC6707003A1AFB /* CDMarkdownNSLabel.swift */; };
+		5F11F4522FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44E2FCC6707003A1AFB /* CDMarkdownNSTextView.swift */; };
+		5F11F4532FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44D2FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift */; };
+		5F11F4542FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44C2FCC6707003A1AFB /* CDMarkdownNSLabel.swift */; };
+		5F11F4552FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44E2FCC6707003A1AFB /* CDMarkdownNSTextView.swift */; };
+		5F11F4562FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44D2FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift */; };
+		5F11F4572FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44C2FCC6707003A1AFB /* CDMarkdownNSLabel.swift */; };
+		5F11F4582FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44E2FCC6707003A1AFB /* CDMarkdownNSTextView.swift */; };
+		5F11F4592FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44D2FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift */; };
+		5F11F45A2FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44C2FCC6707003A1AFB /* CDMarkdownNSLabel.swift */; };
+		5F11F45B2FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44E2FCC6707003A1AFB /* CDMarkdownNSTextView.swift */; };
+		5F11F45C2FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44D2FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift */; };
+		5F11F45D2FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F11F44C2FCC6707003A1AFB /* CDMarkdownNSLabel.swift */; };
+		5F4315BC2FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315BB2FD2705800FAC621 /* CDMarkdownLinkReference.swift */; };
+		5F4315BD2FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315BB2FD2705800FAC621 /* CDMarkdownLinkReference.swift */; };
+		5F4315BE2FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315BB2FD2705800FAC621 /* CDMarkdownLinkReference.swift */; };
+		5F4315BF2FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315BB2FD2705800FAC621 /* CDMarkdownLinkReference.swift */; };
+		5F4315C02FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315BB2FD2705800FAC621 /* CDMarkdownLinkReference.swift */; };
+		5F4315C22FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C12FD2707B00FAC621 /* CDMarkdownEnvironmentKey.swift */; };
+		5F4315C32FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C12FD2707B00FAC621 /* CDMarkdownEnvironmentKey.swift */; };
+		5F4315C42FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C12FD2707B00FAC621 /* CDMarkdownEnvironmentKey.swift */; };
+		5F4315C52FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C12FD2707B00FAC621 /* CDMarkdownEnvironmentKey.swift */; };
+		5F4315C62FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C12FD2707B00FAC621 /* CDMarkdownEnvironmentKey.swift */; };
+		5F4315C82FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C72FD2709600FAC621 /* CDMarkdownTheme.swift */; };
+		5F4315C92FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C72FD2709600FAC621 /* CDMarkdownTheme.swift */; };
+		5F4315CA2FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C72FD2709600FAC621 /* CDMarkdownTheme.swift */; };
+		5F4315CB2FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C72FD2709600FAC621 /* CDMarkdownTheme.swift */; };
+		5F4315CC2FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315C72FD2709600FAC621 /* CDMarkdownTheme.swift */; };
+		5F4315CF2FD270B200FAC621 /* CDMarkdownText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CD2FD270B200FAC621 /* CDMarkdownText.swift */; };
+		5F4315D02FD270B200FAC621 /* CDMarkdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CE2FD270B200FAC621 /* CDMarkdownView.swift */; };
+		5F4315D12FD270B200FAC621 /* CDMarkdownText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CD2FD270B200FAC621 /* CDMarkdownText.swift */; };
+		5F4315D22FD270B200FAC621 /* CDMarkdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CE2FD270B200FAC621 /* CDMarkdownView.swift */; };
+		5F4315D32FD270B200FAC621 /* CDMarkdownText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CD2FD270B200FAC621 /* CDMarkdownText.swift */; };
+		5F4315D42FD270B200FAC621 /* CDMarkdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CE2FD270B200FAC621 /* CDMarkdownView.swift */; };
+		5F4315D52FD270B200FAC621 /* CDMarkdownText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CD2FD270B200FAC621 /* CDMarkdownText.swift */; };
+		5F4315D62FD270B200FAC621 /* CDMarkdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CE2FD270B200FAC621 /* CDMarkdownView.swift */; };
+		5F4315D72FD270B200FAC621 /* CDMarkdownText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CD2FD270B200FAC621 /* CDMarkdownText.swift */; };
+		5F4315D82FD270B200FAC621 /* CDMarkdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4315CE2FD270B200FAC621 /* CDMarkdownView.swift */; };
+		5F4316A32FD280B300FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A12FD280B100FAC621 /* CDMarkdownTextLayoutFragment.swift */; };
+		5F4316A42FD280B400FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A22FD280B200FAC621 /* CDMarkdownTextLayoutManager.swift */; };
+		5F4316A52FD280B500FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A12FD280B100FAC621 /* CDMarkdownTextLayoutFragment.swift */; };
+		5F4316A62FD280B600FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A22FD280B200FAC621 /* CDMarkdownTextLayoutManager.swift */; };
+		5F4316A72FD280B700FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A12FD280B100FAC621 /* CDMarkdownTextLayoutFragment.swift */; };
+		5F4316A82FD280B800FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A22FD280B200FAC621 /* CDMarkdownTextLayoutManager.swift */; };
+		5F4316A92FD280B900FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A12FD280B100FAC621 /* CDMarkdownTextLayoutFragment.swift */; };
+		5F4316AA2FD280BA00FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A22FD280B200FAC621 /* CDMarkdownTextLayoutManager.swift */; };
+		5F4316AB2FD280BB00FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A12FD280B100FAC621 /* CDMarkdownTextLayoutFragment.swift */; };
+		5F4316AC2FD280BC00FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4316A22FD280B200FAC621 /* CDMarkdownTextLayoutManager.swift */; };
+		5FB6FB962FB3FD6100E97C06 /* CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B26790392868AC0E00DFAAA5 /* CDMarkdownKit.swift */; };
+		5FB6FB972FB3FD6100E97C06 /* CDMarkdownParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366091F324DE90078B962 /* CDMarkdownParser.swift */; };
+		84B2D4D7D243FDC4D794A26D /* CDMarkdownParser+Dedent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28110ADBCD8C6080C78D403A /* CDMarkdownParser+Dedent.swift */; };
+		5FB6FB982FB3FD6100E97C06 /* CDMarkdownAutomaticLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660B1F324DE90078B962 /* CDMarkdownAutomaticLink.swift */; };
+		5FB6FB992FB3FD6100E97C06 /* CDMarkdownBold.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660C1F324DE90078B962 /* CDMarkdownBold.swift */; };
+		5FB6FB9A2FB3FD6100E97C06 /* CDMarkdownCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660D1F324DE90078B962 /* CDMarkdownCode.swift */; };
+		5FB6FB9B2FB3FD6100E97C06 /* CDMarkdownHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660E1F324DE90078B962 /* CDMarkdownHeader.swift */; };
+		5FB6FB9C2FB3FD6100E97C06 /* CDMarkdownImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366071F324DE90078B962 /* CDMarkdownImage.swift */; };
+		5FB6FB9D2FB3FD6100E97C06 /* CDMarkdownItalic.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660F1F324DE90078B962 /* CDMarkdownItalic.swift */; };
+		5FB6FB9E2FB3FD6100E97C06 /* CDMarkdownLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366081F324DE90078B962 /* CDMarkdownLink.swift */; };
+		5FB6FB9F2FB3FD6100E97C06 /* CDMarkdownList.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366101F324DE90078B962 /* CDMarkdownList.swift */; };
+		5FB6FBA02FB3FD6100E97C06 /* CDMarkdownQuote.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366191F324DE90078B962 /* CDMarkdownQuote.swift */; };
+		5FB6FBA12FB3FD6100E97C06 /* CDMarkdownStrikethrough.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2CAD0A028FC20150069CA4B /* CDMarkdownStrikethrough.swift */; };
+		678608D520866EF751E58B0E /* CDMarkdownSwiftSyntaxLexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEBFF8E82513A371C9476BFA /* CDMarkdownSwiftSyntaxLexer.swift */; };
+		5FD16F4E5ABA4DB89ED50E46 /* CDMarkdownSyntaxLexers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E65E4A4AD9E54B2097A643C3 /* CDMarkdownSyntaxLexers.swift */; };
+		3B7396324B83E134237791A3 /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6C29F0A2C1D9752DC1886D /* CDMarkdownDefaultSyntaxHighlighter.swift */; };
+		ADA2B25EED2C245E9A9DDE29 /* CDMarkdownSyntaxHighlighting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538DE37186E62BBE54749523 /* CDMarkdownSyntaxHighlighting.swift */; };
+		5FB6FBA22FB3FD6100E97C06 /* CDMarkdownOrderedList.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A1 /* CDMarkdownOrderedList.swift */; };
+		5FB6FBA32FB3FD6100E97C06 /* CDMarkdownTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A2 /* CDMarkdownTable.swift */; };
+		5FB6FBA42FB3FD6100E97C06 /* CDMarkdownSyntax.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3661B1F324DE90078B962 /* CDMarkdownSyntax.swift */; };
+		5FB6FBA52FB3FD6100E97C06 /* CDMarkdownCodeEscaping.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366121F324DE90078B962 /* CDMarkdownCodeEscaping.swift */; };
+		5FB6FBA62FB3FD6100E97C06 /* CDMarkdownEscaping.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366151F324DE90078B962 /* CDMarkdownEscaping.swift */; };
+		5FB6FBA72FB3FD6100E97C06 /* CDMarkdownUnescaping.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3661C1F324DE90078B962 /* CDMarkdownUnescaping.swift */; };
+		5FB6FBA82FB3FD6100E97C06 /* CDColor+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3661E1F324DE90078B962 /* CDColor+CDMarkdownKit.swift */; };
+		5FB6FBA92FB3FD6100E97C06 /* CDFont+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3661F1F324DE90078B962 /* CDFont+CDMarkdownKit.swift */; };
+		5FB6FBAA2FB3FD6100E97C06 /* CDImage+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0AD09421063D36007B718F /* CDImage+CDMarkdownKit.swift */; };
+		5FB6FBAB2FB3FD6100E97C06 /* Dictionary+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B29FE73B21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift */; };
+		5FB6FBAC2FB3FD6100E97C06 /* NSAttributedString+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22C0E9221B1AD16006CE401 /* NSAttributedString+CDMarkdownKit.swift */; };
+		5FB6FBAD2FB3FD6100E97C06 /* NSMutableAttributedString+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22C0E8021B18AA8006CE401 /* NSMutableAttributedString+CDMarkdownKit.swift */; };
+		5FB6FBAE2FB3FD6100E97C06 /* NSTextCheckingResult+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22C0E8521B195C4006CE401 /* NSTextCheckingResult+CDMarkdownKit.swift */; };
+		5FB6FBAF2FB3FD6100E97C06 /* NSTextStorage+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22C0E8D21B1AAD5006CE401 /* NSTextStorage+CDMarkdownKit.swift */; };
+		5FB6FBB02FB3FD6100E97C06 /* String+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3661D1F324DE90078B962 /* String+CDMarkdownKit.swift */; };
+		5FB6FBB12FB3FD6100E97C06 /* CDAttributedStringKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = B255AD8520D8000A00E8044D /* CDAttributedStringKey.swift */; };
+		5FB6FBB22FB3FD6100E97C06 /* CDColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B205C6651FC129EB00E74CBA /* CDColor.swift */; };
+		5FB6FBB32FB3FD6100E97C06 /* CDFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = B205C66A1FC129FC00E74CBA /* CDFont.swift */; };
+		5FB6FBB42FB3FD6100E97C06 /* CDImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B205C66F1FC135DF00E74CBA /* CDImage.swift */; };
+		5FB6FBB52FB3FD6100E97C06 /* CDMarkdownCommonElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366131F324DE90078B962 /* CDMarkdownCommonElement.swift */; };
+		5FB6FBB62FB3FD6100E97C06 /* CDMarkdownElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366141F324DE90078B962 /* CDMarkdownElement.swift */; };
+		5FB6FBB72FB3FD6100E97C06 /* CDMarkdownLevelElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366171F324DE90078B962 /* CDMarkdownLevelElement.swift */; };
+		5FB6FBB82FB3FD6100E97C06 /* CDMarkdownLinkElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366181F324DE90078B962 /* CDMarkdownLinkElement.swift */; };
+		5FB6FBB92FB3FD6100E97C06 /* CDMarkdownStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3661A1F324DE90078B962 /* CDMarkdownStyle.swift */; };
+		5FB6FBBA2FB3FD6100E97C06 /* CDMarkdownLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660A1F324DE90078B962 /* CDMarkdownLabel.swift */; };
+		5FB6FBBB2FB3FD6100E97C06 /* CDMarkdownLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366161F324DE90078B962 /* CDMarkdownLayoutManager.swift */; };
+		5FB6FBBC2FB3FD6100E97C06 /* CDMarkdownTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366111F324DE90078B962 /* CDMarkdownTextView.swift */; };
+		5FE1B0EE2FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0EC2FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift */; };
+		5FE1B0EF2FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0ED2FCBD76600D912E9 /* CDMarkdownTaskList.swift */; };
+		5FE1B0F02FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0EC2FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift */; };
+		5FE1B0F12FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0ED2FCBD76600D912E9 /* CDMarkdownTaskList.swift */; };
+		5FE1B0F22FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0EC2FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift */; };
+		5FE1B0F32FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0ED2FCBD76600D912E9 /* CDMarkdownTaskList.swift */; };
+		5FE1B0F42FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0EC2FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift */; };
+		5FE1B0F52FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0ED2FCBD76600D912E9 /* CDMarkdownTaskList.swift */; };
+		5FE1B0F62FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0EC2FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift */; };
+		5FE1B0F72FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE1B0ED2FCBD76600D912E9 /* CDMarkdownTaskList.swift */; };
 		B205C6661FC129EB00E74CBA /* CDColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B205C6651FC129EB00E74CBA /* CDColor.swift */; };
 		B205C6671FC129EB00E74CBA /* CDColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B205C6651FC129EB00E74CBA /* CDColor.swift */; };
 		B205C6681FC129EB00E74CBA /* CDColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B205C6651FC129EB00E74CBA /* CDColor.swift */; };
@@ -52,6 +156,7 @@
 		B29FE73E21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B29FE73B21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift */; };
 		B29FE73F21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B29FE73B21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift */; };
 		B2ACA09E1FBF95A400EABEF6 /* CDMarkdownParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366091F324DE90078B962 /* CDMarkdownParser.swift */; };
+		60C990C37C64535BFD2455E7 /* CDMarkdownParser+Dedent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28110ADBCD8C6080C78D403A /* CDMarkdownParser+Dedent.swift */; };
 		B2ACA09F1FBF95A400EABEF6 /* CDMarkdownAutomaticLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660B1F324DE90078B962 /* CDMarkdownAutomaticLink.swift */; };
 		B2ACA0A01FBF95A400EABEF6 /* CDMarkdownBold.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660C1F324DE90078B962 /* CDMarkdownBold.swift */; };
 		B2ACA0A11FBF95A400EABEF6 /* CDMarkdownCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660D1F324DE90078B962 /* CDMarkdownCode.swift */; };
@@ -77,6 +182,7 @@
 		B2ACA0B51FBF95A400EABEF6 /* CDMarkdownLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366161F324DE90078B962 /* CDMarkdownLayoutManager.swift */; };
 		B2ACA0B61FBF95A400EABEF6 /* CDMarkdownTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366111F324DE90078B962 /* CDMarkdownTextView.swift */; };
 		B2ACA0B71FBF960A00EABEF6 /* CDMarkdownParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366091F324DE90078B962 /* CDMarkdownParser.swift */; };
+		E8609B43AB7A1E7C28BCB53A /* CDMarkdownParser+Dedent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28110ADBCD8C6080C78D403A /* CDMarkdownParser+Dedent.swift */; };
 		B2ACA0B81FBF960A00EABEF6 /* CDMarkdownAutomaticLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660B1F324DE90078B962 /* CDMarkdownAutomaticLink.swift */; };
 		B2ACA0B91FBF960A00EABEF6 /* CDMarkdownBold.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660C1F324DE90078B962 /* CDMarkdownBold.swift */; };
 		B2ACA0BA1FBF960A00EABEF6 /* CDMarkdownCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660D1F324DE90078B962 /* CDMarkdownCode.swift */; };
@@ -102,6 +208,7 @@
 		B2ACA0CE1FBF960A00EABEF6 /* CDMarkdownLayoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366161F324DE90078B962 /* CDMarkdownLayoutManager.swift */; };
 		B2ACA0CF1FBF960A00EABEF6 /* CDMarkdownTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366111F324DE90078B962 /* CDMarkdownTextView.swift */; };
 		B2ACA0D01FBF967800EABEF6 /* CDMarkdownParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366091F324DE90078B962 /* CDMarkdownParser.swift */; };
+		C9BE6B0E84B3F7CEBC492319 /* CDMarkdownParser+Dedent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28110ADBCD8C6080C78D403A /* CDMarkdownParser+Dedent.swift */; };
 		B2ACA0D11FBF967800EABEF6 /* CDMarkdownAutomaticLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660B1F324DE90078B962 /* CDMarkdownAutomaticLink.swift */; };
 		B2ACA0D21FBF967800EABEF6 /* CDMarkdownBold.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660C1F324DE90078B962 /* CDMarkdownBold.swift */; };
 		B2ACA0D31FBF967800EABEF6 /* CDMarkdownCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660D1F324DE90078B962 /* CDMarkdownCode.swift */; };
@@ -129,6 +236,7 @@
 		B2B366201F324DE90078B962 /* CDMarkdownImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366071F324DE90078B962 /* CDMarkdownImage.swift */; };
 		B2B366211F324DE90078B962 /* CDMarkdownLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366081F324DE90078B962 /* CDMarkdownLink.swift */; };
 		B2B366221F324DE90078B962 /* CDMarkdownParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B366091F324DE90078B962 /* CDMarkdownParser.swift */; };
+		AB758E9B73CE09C9A6201AB8 /* CDMarkdownParser+Dedent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28110ADBCD8C6080C78D403A /* CDMarkdownParser+Dedent.swift */; };
 		B2B366231F324DE90078B962 /* CDMarkdownLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660A1F324DE90078B962 /* CDMarkdownLabel.swift */; };
 		B2B366241F324DE90078B962 /* CDMarkdownAutomaticLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660B1F324DE90078B962 /* CDMarkdownAutomaticLink.swift */; };
 		B2B366251F324DE90078B962 /* CDMarkdownBold.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3660C1F324DE90078B962 /* CDMarkdownBold.swift */; };
@@ -152,13 +260,70 @@
 		B2B366371F324DE90078B962 /* CDColor+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3661E1F324DE90078B962 /* CDColor+CDMarkdownKit.swift */; };
 		B2B366381F324DE90078B962 /* CDFont+CDMarkdownKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B3661F1F324DE90078B962 /* CDFont+CDMarkdownKit.swift */; };
 		B2CAD0A128FC20150069CA4B /* CDMarkdownStrikethrough.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2CAD0A028FC20150069CA4B /* CDMarkdownStrikethrough.swift */; };
+		B0D75FA8E5443E5A37C71BD9 /* CDMarkdownSwiftSyntaxLexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEBFF8E82513A371C9476BFA /* CDMarkdownSwiftSyntaxLexer.swift */; };
+		75F3034827CB48B5B4113C5C /* CDMarkdownSyntaxLexers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E65E4A4AD9E54B2097A643C3 /* CDMarkdownSyntaxLexers.swift */; };
+		0D006313B2F089D5091CB8F3 /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6C29F0A2C1D9752DC1886D /* CDMarkdownDefaultSyntaxHighlighter.swift */; };
+		8B7C7E021E2D0E0F7FEAD7A6 /* CDMarkdownSyntaxHighlighting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538DE37186E62BBE54749523 /* CDMarkdownSyntaxHighlighting.swift */; };
 		B2CAD0A228FC20150069CA4B /* CDMarkdownStrikethrough.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2CAD0A028FC20150069CA4B /* CDMarkdownStrikethrough.swift */; };
+		9E8D7DAC87B00A284C1DF571 /* CDMarkdownSwiftSyntaxLexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEBFF8E82513A371C9476BFA /* CDMarkdownSwiftSyntaxLexer.swift */; };
+		2C1D9CCFBAA747128B58287D /* CDMarkdownSyntaxLexers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E65E4A4AD9E54B2097A643C3 /* CDMarkdownSyntaxLexers.swift */; };
+		BB8000E569A4A464F483072C /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6C29F0A2C1D9752DC1886D /* CDMarkdownDefaultSyntaxHighlighter.swift */; };
+		967D5DB698E572B1677E74BC /* CDMarkdownSyntaxHighlighting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538DE37186E62BBE54749523 /* CDMarkdownSyntaxHighlighting.swift */; };
 		B2CAD0A328FC20150069CA4B /* CDMarkdownStrikethrough.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2CAD0A028FC20150069CA4B /* CDMarkdownStrikethrough.swift */; };
+		113254B9E90C54E5884E8B38 /* CDMarkdownSwiftSyntaxLexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEBFF8E82513A371C9476BFA /* CDMarkdownSwiftSyntaxLexer.swift */; };
+		6E55FBE806D64503A1502CF4 /* CDMarkdownSyntaxLexers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E65E4A4AD9E54B2097A643C3 /* CDMarkdownSyntaxLexers.swift */; };
+		9A2D0939E6315F37625FE2E8 /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6C29F0A2C1D9752DC1886D /* CDMarkdownDefaultSyntaxHighlighter.swift */; };
+		42F5FA3CADE06569D9BB1C12 /* CDMarkdownSyntaxHighlighting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538DE37186E62BBE54749523 /* CDMarkdownSyntaxHighlighting.swift */; };
 		B2CAD0A428FC20150069CA4B /* CDMarkdownStrikethrough.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2CAD0A028FC20150069CA4B /* CDMarkdownStrikethrough.swift */; };
+		6140483B1635EFF5CB387254 /* CDMarkdownSwiftSyntaxLexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEBFF8E82513A371C9476BFA /* CDMarkdownSwiftSyntaxLexer.swift */; };
+		16CD9F28BD114DA7899444C3 /* CDMarkdownSyntaxLexers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E65E4A4AD9E54B2097A643C3 /* CDMarkdownSyntaxLexers.swift */; };
+		13B46ACF2A44509C8B9F121A /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6C29F0A2C1D9752DC1886D /* CDMarkdownDefaultSyntaxHighlighter.swift */; };
+		19E3F48236F783252DD0F026 /* CDMarkdownSyntaxHighlighting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538DE37186E62BBE54749523 /* CDMarkdownSyntaxHighlighting.swift */; };
+		CD0001AA00000000000000B1 /* CDMarkdownOrderedList.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A1 /* CDMarkdownOrderedList.swift */; };
+		CD0001AA00000000000000B2 /* CDMarkdownOrderedList.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A1 /* CDMarkdownOrderedList.swift */; };
+		CD0001AA00000000000000B3 /* CDMarkdownOrderedList.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A1 /* CDMarkdownOrderedList.swift */; };
+		CD0001AA00000000000000B4 /* CDMarkdownOrderedList.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A1 /* CDMarkdownOrderedList.swift */; };
+		CD0001AA00000000000000C1 /* CDMarkdownTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A2 /* CDMarkdownTable.swift */; };
+		CD0001AA00000000000000C2 /* CDMarkdownTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A2 /* CDMarkdownTable.swift */; };
+		CD0001AA00000000000000C3 /* CDMarkdownTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A2 /* CDMarkdownTable.swift */; };
+		CD0001AA00000000000000C4 /* CDMarkdownTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0001AA00000000000000A2 /* CDMarkdownTable.swift */; };
+		C240D861D456B27B919434C1 /* CDMarkdownParser+Initialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 111B79CEE29CB70189488DC1 /* CDMarkdownParser+Initialization.swift */; };
+		984C7894C47F56038B8811CD /* CDMarkdownParser+Initialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 111B79CEE29CB70189488DC1 /* CDMarkdownParser+Initialization.swift */; };
+		1F204504C4D20AA33907C3F1 /* CDMarkdownParser+Initialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 111B79CEE29CB70189488DC1 /* CDMarkdownParser+Initialization.swift */; };
+		2B50B46D87DF8B4E5938801B /* CDMarkdownParser+Initialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 111B79CEE29CB70189488DC1 /* CDMarkdownParser+Initialization.swift */; };
+		B0AB514E6D72DD9A449FB6F9 /* CDMarkdownParser+Initialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 111B79CEE29CB70189488DC1 /* CDMarkdownParser+Initialization.swift */; };
+		BBF074EE6FEDC4AF196AEB46 /* CDMarkdownParser+Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C51477C5DE6A8829F0679B9 /* CDMarkdownParser+Support.swift */; };
+		7BF83C8D41A077785E742AF9 /* CDMarkdownParser+Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C51477C5DE6A8829F0679B9 /* CDMarkdownParser+Support.swift */; };
+		FC5A22AD0330DE921D156F88 /* CDMarkdownParser+Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C51477C5DE6A8829F0679B9 /* CDMarkdownParser+Support.swift */; };
+		BF2FC2623D3E222914E132B3 /* CDMarkdownParser+Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C51477C5DE6A8829F0679B9 /* CDMarkdownParser+Support.swift */; };
+		71A0054B789C220FCF23AC47 /* CDMarkdownParser+Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C51477C5DE6A8829F0679B9 /* CDMarkdownParser+Support.swift */; };
+		6F27D78D7EC64E31193BEF08 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEDEE6675E3AD7CCE3C0724A /* CDMarkdownLabel+TextKitConfiguration.swift */; };
+		7E40E83EB3358066EC8A45D1 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEDEE6675E3AD7CCE3C0724A /* CDMarkdownLabel+TextKitConfiguration.swift */; };
+		B464630E3DC161451453C520 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEDEE6675E3AD7CCE3C0724A /* CDMarkdownLabel+TextKitConfiguration.swift */; };
+		8F426B16098E2930F344CB69 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEDEE6675E3AD7CCE3C0724A /* CDMarkdownLabel+TextKitConfiguration.swift */; };
+		B8CF1345565264AD02098092 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEDEE6675E3AD7CCE3C0724A /* CDMarkdownLabel+TextKitConfiguration.swift */; };
+		7666BB6E3032F702B2E7FF25 /* CDMarkdownLabel+LinkInteraction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF36928831D507A332DFB09 /* CDMarkdownLabel+LinkInteraction.swift */; };
+		6735AFC4DD9705C01A6F3609 /* CDMarkdownLabel+LinkInteraction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF36928831D507A332DFB09 /* CDMarkdownLabel+LinkInteraction.swift */; };
+		BB0D351F2A157DDB7B6FA647 /* CDMarkdownLabel+LinkInteraction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF36928831D507A332DFB09 /* CDMarkdownLabel+LinkInteraction.swift */; };
+		0C13A4DF90F758B9E5FA96AF /* CDMarkdownLabel+LinkInteraction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF36928831D507A332DFB09 /* CDMarkdownLabel+LinkInteraction.swift */; };
+		48A3312276CE89C0EF833873 /* CDMarkdownLabel+LinkInteraction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF36928831D507A332DFB09 /* CDMarkdownLabel+LinkInteraction.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		5F0AD09421063D36007B718F /* CDImage+CDMarkdownKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CDImage+CDMarkdownKit.swift"; sourceTree = "<group>"; };
+		5F11F44C2FCC6707003A1AFB /* CDMarkdownNSLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownNSLabel.swift; sourceTree = "<group>"; };
+		5F11F44D2FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownNSLayoutManager.swift; sourceTree = "<group>"; };
+		5F11F44E2FCC6707003A1AFB /* CDMarkdownNSTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownNSTextView.swift; sourceTree = "<group>"; };
+		5F4315BB2FD2705800FAC621 /* CDMarkdownLinkReference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownLinkReference.swift; sourceTree = "<group>"; };
+		5F4315C12FD2707B00FAC621 /* CDMarkdownEnvironmentKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownEnvironmentKey.swift; sourceTree = "<group>"; };
+		5F4315C72FD2709600FAC621 /* CDMarkdownTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownTheme.swift; sourceTree = "<group>"; };
+		5F4315CD2FD270B200FAC621 /* CDMarkdownText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownText.swift; sourceTree = "<group>"; };
+		5F4315CE2FD270B200FAC621 /* CDMarkdownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownView.swift; sourceTree = "<group>"; };
+		5F4316A12FD280B100FAC621 /* CDMarkdownTextLayoutFragment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownTextLayoutFragment.swift; sourceTree = "<group>"; };
+		5F4316A22FD280B200FAC621 /* CDMarkdownTextLayoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownTextLayoutManager.swift; sourceTree = "<group>"; };
+		5FB6FB8C2FB3FCA500E97C06 /* CDMarkdownKit_visionOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CDMarkdownKit_visionOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5FE1B0EC2FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownHorizontalRule.swift; sourceTree = "<group>"; };
+		5FE1B0ED2FCBD76600D912E9 /* CDMarkdownTaskList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownTaskList.swift; sourceTree = "<group>"; };
 		B205C6651FC129EB00E74CBA /* CDColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDColor.swift; sourceTree = "<group>"; };
 		B205C66A1FC129FC00E74CBA /* CDFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDFont.swift; sourceTree = "<group>"; };
 		B205C66F1FC135DF00E74CBA /* CDImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDImage.swift; sourceTree = "<group>"; };
@@ -184,6 +349,7 @@
 		B2B366071F324DE90078B962 /* CDMarkdownImage.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CDMarkdownImage.swift; sourceTree = "<group>"; };
 		B2B366081F324DE90078B962 /* CDMarkdownLink.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CDMarkdownLink.swift; sourceTree = "<group>"; };
 		B2B366091F324DE90078B962 /* CDMarkdownParser.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CDMarkdownParser.swift; sourceTree = "<group>"; };
+		28110ADBCD8C6080C78D403A /* CDMarkdownParser+Dedent.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "CDMarkdownParser+Dedent.swift"; sourceTree = "<group>"; };
 		B2B3660A1F324DE90078B962 /* CDMarkdownLabel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CDMarkdownLabel.swift; sourceTree = "<group>"; };
 		B2B3660B1F324DE90078B962 /* CDMarkdownAutomaticLink.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CDMarkdownAutomaticLink.swift; sourceTree = "<group>"; };
 		B2B3660C1F324DE90078B962 /* CDMarkdownBold.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CDMarkdownBold.swift; sourceTree = "<group>"; };
@@ -207,12 +373,28 @@
 		B2B3661E1F324DE90078B962 /* CDColor+CDMarkdownKit.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "CDColor+CDMarkdownKit.swift"; sourceTree = "<group>"; };
 		B2B3661F1F324DE90078B962 /* CDFont+CDMarkdownKit.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "CDFont+CDMarkdownKit.swift"; sourceTree = "<group>"; };
 		B2CAD0A028FC20150069CA4B /* CDMarkdownStrikethrough.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownStrikethrough.swift; sourceTree = "<group>"; };
-		B2D61BD320CF62F80091BFFF /* ISSUE_TEMPLATE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = ISSUE_TEMPLATE.md; path = .github/ISSUE_TEMPLATE.md; sourceTree = "<group>"; };
+		EEBFF8E82513A371C9476BFA /* CDMarkdownSwiftSyntaxLexer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownSwiftSyntaxLexer.swift; sourceTree = "<group>"; };
+		E65E4A4AD9E54B2097A643C3 /* CDMarkdownSyntaxLexers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownSyntaxLexers.swift; sourceTree = "<group>"; };
+		2A6C29F0A2C1D9752DC1886D /* CDMarkdownDefaultSyntaxHighlighter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownDefaultSyntaxHighlighter.swift; sourceTree = "<group>"; };
+		538DE37186E62BBE54749523 /* CDMarkdownSyntaxHighlighting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownSyntaxHighlighting.swift; sourceTree = "<group>"; };
 		B2D61BD420CF62F80091BFFF /* PULL_REQUEST_TEMPLATE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = PULL_REQUEST_TEMPLATE.md; path = .github/PULL_REQUEST_TEMPLATE.md; sourceTree = "<group>"; };
 		B2FD53B520CFACA3004E97B5 /* CONTRIBUTING.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CONTRIBUTING.md; sourceTree = "<group>"; };
+		CD0001AA00000000000000A1 /* CDMarkdownOrderedList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownOrderedList.swift; sourceTree = "<group>"; };
+		CD0001AA00000000000000A2 /* CDMarkdownTable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDMarkdownTable.swift; sourceTree = "<group>"; };
+		111B79CEE29CB70189488DC1 /* CDMarkdownParser+Initialization.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "CDMarkdownParser+Initialization.swift"; sourceTree = "<group>"; };
+		1C51477C5DE6A8829F0679B9 /* CDMarkdownParser+Support.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "CDMarkdownParser+Support.swift"; sourceTree = "<group>"; };
+		EEDEE6675E3AD7CCE3C0724A /* CDMarkdownLabel+TextKitConfiguration.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "CDMarkdownLabel+TextKitConfiguration.swift"; sourceTree = "<group>"; };
+		1FF36928831D507A332DFB09 /* CDMarkdownLabel+LinkInteraction.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "CDMarkdownLabel+LinkInteraction.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		5FB6FB892FB3FCA500E97C06 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B2ACA0731FBF93ED00EABEF6 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -251,6 +433,7 @@
 				B205C6651FC129EB00E74CBA /* CDColor.swift */,
 				B205C66A1FC129FC00E74CBA /* CDFont.swift */,
 				B205C66F1FC135DF00E74CBA /* CDImage.swift */,
+				5F4315C72FD2709600FAC621 /* CDMarkdownTheme.swift */,
 			);
 			name = Helpers;
 			sourceTree = "<group>";
@@ -260,7 +443,6 @@
 			children = (
 				B27A78081FC13F87001491C6 /* CHANGELOG.md */,
 				B2FD53B520CFACA3004E97B5 /* CONTRIBUTING.md */,
-				B2D61BD320CF62F80091BFFF /* ISSUE_TEMPLATE.md */,
 				B2D61BD420CF62F80091BFFF /* PULL_REQUEST_TEMPLATE.md */,
 				B27A78061FC13F87001491C6 /* README.md */,
 			);
@@ -296,6 +478,7 @@
 				B2ACA0771FBF93ED00EABEF6 /* CDMarkdownKit.framework */,
 				B2ACA0841FBF940700EABEF6 /* CDMarkdownKit.framework */,
 				B2ACA0911FBF941B00EABEF6 /* CDMarkdownKit.framework */,
+				5FB6FB8C2FB3FCA500E97C06 /* CDMarkdownKit_visionOS.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -330,13 +513,22 @@
 				B2B3660C1F324DE90078B962 /* CDMarkdownBold.swift */,
 				B2B3660D1F324DE90078B962 /* CDMarkdownCode.swift */,
 				B2B3660E1F324DE90078B962 /* CDMarkdownHeader.swift */,
+				5FE1B0EC2FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift */,
 				B2B366071F324DE90078B962 /* CDMarkdownImage.swift */,
 				B2B3660F1F324DE90078B962 /* CDMarkdownItalic.swift */,
 				B2B366081F324DE90078B962 /* CDMarkdownLink.swift */,
+				5F4315BB2FD2705800FAC621 /* CDMarkdownLinkReference.swift */,
 				B2B366101F324DE90078B962 /* CDMarkdownList.swift */,
+				CD0001AA00000000000000A1 /* CDMarkdownOrderedList.swift */,
 				B2B366191F324DE90078B962 /* CDMarkdownQuote.swift */,
 				B2CAD0A028FC20150069CA4B /* CDMarkdownStrikethrough.swift */,
+				EEBFF8E82513A371C9476BFA /* CDMarkdownSwiftSyntaxLexer.swift */,
+				E65E4A4AD9E54B2097A643C3 /* CDMarkdownSyntaxLexers.swift */,
+				2A6C29F0A2C1D9752DC1886D /* CDMarkdownDefaultSyntaxHighlighter.swift */,
+				538DE37186E62BBE54749523 /* CDMarkdownSyntaxHighlighting.swift */,
 				B2B3661B1F324DE90078B962 /* CDMarkdownSyntax.swift */,
+				CD0001AA00000000000000A2 /* CDMarkdownTable.swift */,
+				5FE1B0ED2FCBD76600D912E9 /* CDMarkdownTaskList.swift */,
 				B2B3663A1F324E040078B962 /* Escaping */,
 			);
 			name = Elements;
@@ -356,8 +548,12 @@
 			isa = PBXGroup;
 			children = (
 				B2B3661E1F324DE90078B962 /* CDColor+CDMarkdownKit.swift */,
+				28110ADBCD8C6080C78D403A /* CDMarkdownParser+Dedent.swift */,
+				111B79CEE29CB70189488DC1 /* CDMarkdownParser+Initialization.swift */,
+				1C51477C5DE6A8829F0679B9 /* CDMarkdownParser+Support.swift */,
 				B2B3661F1F324DE90078B962 /* CDFont+CDMarkdownKit.swift */,
 				5F0AD09421063D36007B718F /* CDImage+CDMarkdownKit.swift */,
+				5F4315C12FD2707B00FAC621 /* CDMarkdownEnvironmentKey.swift */,
 				B29FE73B21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift */,
 				B22C0E9221B1AD16006CE401 /* NSAttributedString+CDMarkdownKit.swift */,
 				B22C0E8021B18AA8006CE401 /* NSMutableAttributedString+CDMarkdownKit.swift */,
@@ -384,8 +580,17 @@
 			isa = PBXGroup;
 			children = (
 				B2B3660A1F324DE90078B962 /* CDMarkdownLabel.swift */,
+				EEDEE6675E3AD7CCE3C0724A /* CDMarkdownLabel+TextKitConfiguration.swift */,
+				1FF36928831D507A332DFB09 /* CDMarkdownLabel+LinkInteraction.swift */,
 				B2B366161F324DE90078B962 /* CDMarkdownLayoutManager.swift */,
+				5F11F44C2FCC6707003A1AFB /* CDMarkdownNSLabel.swift */,
+				5F11F44D2FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift */,
+				5F11F44E2FCC6707003A1AFB /* CDMarkdownNSTextView.swift */,
+				5F4315CD2FD270B200FAC621 /* CDMarkdownText.swift */,
+				5F4316A12FD280B100FAC621 /* CDMarkdownTextLayoutFragment.swift */,
+				5F4316A22FD280B200FAC621 /* CDMarkdownTextLayoutManager.swift */,
 				B2B366111F324DE90078B962 /* CDMarkdownTextView.swift */,
+				5F4315CE2FD270B200FAC621 /* CDMarkdownView.swift */,
 			);
 			name = UI;
 			sourceTree = "<group>";
@@ -393,6 +598,27 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		5FB6FB8B2FB3FCA500E97C06 /* CDMarkdownKit visionOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5FB6FB942FB3FCA500E97C06 /* Build configuration list for PBXNativeTarget "CDMarkdownKit visionOS" */;
+			buildPhases = (
+				5FB6FB882FB3FCA500E97C06 /* Sources */,
+				5FB6FB892FB3FCA500E97C06 /* Frameworks */,
+				5FB6FB8A2FB3FCA500E97C06 /* Resources */,
+				5FB6FBBE2FB3FD8D00E97C06 /* Swift Lint */,
+				5FB6FBBE2FB3FD8D00E97C07 /* Swift Format */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "CDMarkdownKit visionOS";
+			packageProductDependencies = (
+			);
+			productName = "CDMarkdownKit visionOS";
+			productReference = 5FB6FB8C2FB3FCA500E97C06 /* CDMarkdownKit_visionOS.framework */;
+			productType = "com.apple.product-type.framework";
+		};
 		B2ACA0761FBF93ED00EABEF6 /* CDMarkdownKit macOS */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = B2ACA07C1FBF93ED00EABEF6 /* Build configuration list for PBXNativeTarget "CDMarkdownKit macOS" */;
@@ -401,6 +627,7 @@
 				B2ACA0731FBF93ED00EABEF6 /* Frameworks */,
 				B2ACA0751FBF93ED00EABEF6 /* Resources */,
 				B2CC862C20D4553C00170627 /* Swift Lint */,
+				B2CC862C20D4553C00170628 /* Swift Format */,
 			);
 			buildRules = (
 			);
@@ -419,6 +646,7 @@
 				B2ACA0801FBF940700EABEF6 /* Frameworks */,
 				B2ACA0821FBF940700EABEF6 /* Resources */,
 				B2CC862D20D4554B00170627 /* Swift Lint */,
+				B2CC862D20D4554B00170628 /* Swift Format */,
 			);
 			buildRules = (
 			);
@@ -437,6 +665,7 @@
 				B2ACA08D1FBF941B00EABEF6 /* Frameworks */,
 				B2ACA08F1FBF941B00EABEF6 /* Resources */,
 				B2CC862E20D4555900170627 /* Swift Lint */,
+				B2CC862E20D4555900170628 /* Swift Format */,
 			);
 			buildRules = (
 			);
@@ -455,6 +684,7 @@
 				B2B365B31F3245800078B962 /* Frameworks */,
 				B2B365B51F3245800078B962 /* Resources */,
 				B2CC862B20D4552C00170627 /* Swift Lint */,
+				B2CC862B20D4552C00170628 /* Swift Format */,
 			);
 			buildRules = (
 			);
@@ -471,9 +701,14 @@
 		B2B365AE1F3245800078B962 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastUpgradeCheck = 1410;
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2650;
 				ORGANIZATIONNAME = "Christopher de Haan";
 				TargetAttributes = {
+					5FB6FB8B2FB3FCA500E97C06 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
 					B2ACA0761FBF93ED00EABEF6 = {
 						CreatedOnToolsVersion = 9.1;
 						LastSwiftMigration = 0940;
@@ -513,11 +748,19 @@
 				B2ACA0761FBF93ED00EABEF6 /* CDMarkdownKit macOS */,
 				B2ACA0831FBF940700EABEF6 /* CDMarkdownKit tvOS */,
 				B2ACA0901FBF941B00EABEF6 /* CDMarkdownKit watchOS */,
+				5FB6FB8B2FB3FCA500E97C06 /* CDMarkdownKit visionOS */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		5FB6FB8A2FB3FCA500E97C06 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B2ACA0751FBF93ED00EABEF6 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -549,6 +792,25 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
+		5FB6FBBE2FB3FD8D00E97C06 /* Swift Lint */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Swift Lint";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftlint >/dev/null; then\n    cd \"$SRCROOT\" && swiftlint lint\nelse\n    echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+		};
 		B2CC862B20D4552C00170627 /* Swift Lint */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
@@ -562,7 +824,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "if which swiftlint >/dev/null; then\n    swiftlint lint\nelse\n    echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftlint >/dev/null; then\n    cd \"$SRCROOT\" && swiftlint lint\nelse\n    echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
 		};
 		B2CC862C20D4553C00170627 /* Swift Lint */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -577,7 +839,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "if which swiftlint >/dev/null; then\n    swiftlint lint\nelse\n    echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftlint >/dev/null; then\n    cd \"$SRCROOT\" && swiftlint lint\nelse\n    echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
 		};
 		B2CC862D20D4554B00170627 /* Swift Lint */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -592,7 +854,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "if which swiftlint >/dev/null; then\n    swiftlint lint\nelse\n    echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftlint >/dev/null; then\n    cd \"$SRCROOT\" && swiftlint lint\nelse\n    echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
 		};
 		B2CC862E20D4555900170627 /* Swift Lint */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -607,43 +869,212 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "if which swiftlint >/dev/null; then\n    swiftlint lint\nelse\n    echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftlint >/dev/null; then\n    cd \"$SRCROOT\" && swiftlint lint\nelse\n    echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+		};
+		5FB6FBBE2FB3FD8D00E97C07 /* Swift Format */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Swift Format";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftformat >/dev/null; then\n    cd \"$SRCROOT\" && swiftformat Source Tests --lint\nelse\n    echo \"warning: SwiftFormat not installed, download from https://github.com/nicklockwood/SwiftFormat\"\nfi\n";
+		};
+		B2CC862B20D4552C00170628 /* Swift Format */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Swift Format";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftformat >/dev/null; then\n    cd \"$SRCROOT\" && swiftformat Source Tests --lint\nelse\n    echo \"warning: SwiftFormat not installed, download from https://github.com/nicklockwood/SwiftFormat\"\nfi\n";
+		};
+		B2CC862C20D4553C00170628 /* Swift Format */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Swift Format";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftformat >/dev/null; then\n    cd \"$SRCROOT\" && swiftformat Source Tests --lint\nelse\n    echo \"warning: SwiftFormat not installed, download from https://github.com/nicklockwood/SwiftFormat\"\nfi\n";
+		};
+		B2CC862D20D4554B00170628 /* Swift Format */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Swift Format";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftformat >/dev/null; then\n    cd \"$SRCROOT\" && swiftformat Source Tests --lint\nelse\n    echo \"warning: SwiftFormat not installed, download from https://github.com/nicklockwood/SwiftFormat\"\nfi\n";
+		};
+		B2CC862E20D4555900170628 /* Swift Format */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Swift Format";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftformat >/dev/null; then\n    cd \"$SRCROOT\" && swiftformat Source Tests --lint\nelse\n    echo \"warning: SwiftFormat not installed, download from https://github.com/nicklockwood/SwiftFormat\"\nfi\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		5FB6FB882FB3FCA500E97C06 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5FB6FB962FB3FD6100E97C06 /* CDMarkdownKit.swift in Sources */,
+				5FE1B0F42FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */,
+				5F4315CF2FD270B200FAC621 /* CDMarkdownText.swift in Sources */,
+				5F4315D02FD270B200FAC621 /* CDMarkdownView.swift in Sources */,
+				5FE1B0F52FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */,
+				5FB6FB972FB3FD6100E97C06 /* CDMarkdownParser.swift in Sources */,
+				84B2D4D7D243FDC4D794A26D /* CDMarkdownParser+Dedent.swift in Sources */,
+				5FB6FB982FB3FD6100E97C06 /* CDMarkdownAutomaticLink.swift in Sources */,
+				5FB6FB992FB3FD6100E97C06 /* CDMarkdownBold.swift in Sources */,
+				5FB6FB9A2FB3FD6100E97C06 /* CDMarkdownCode.swift in Sources */,
+				5F11F4522FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */,
+				5F11F4532FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */,
+				5F11F4542FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */,
+				5FB6FB9B2FB3FD6100E97C06 /* CDMarkdownHeader.swift in Sources */,
+				5F4315C32FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */,
+				5FB6FB9C2FB3FD6100E97C06 /* CDMarkdownImage.swift in Sources */,
+				5FB6FB9D2FB3FD6100E97C06 /* CDMarkdownItalic.swift in Sources */,
+				5FB6FB9E2FB3FD6100E97C06 /* CDMarkdownLink.swift in Sources */,
+				5FB6FB9F2FB3FD6100E97C06 /* CDMarkdownList.swift in Sources */,
+				5F4315C92FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */,
+				5FB6FBA02FB3FD6100E97C06 /* CDMarkdownQuote.swift in Sources */,
+				5FB6FBA12FB3FD6100E97C06 /* CDMarkdownStrikethrough.swift in Sources */,
+				678608D520866EF751E58B0E /* CDMarkdownSwiftSyntaxLexer.swift in Sources */,
+				5FD16F4E5ABA4DB89ED50E46 /* CDMarkdownSyntaxLexers.swift in Sources */,
+				3B7396324B83E134237791A3 /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */,
+				ADA2B25EED2C245E9A9DDE29 /* CDMarkdownSyntaxHighlighting.swift in Sources */,
+				5FB6FBA22FB3FD6100E97C06 /* CDMarkdownOrderedList.swift in Sources */,
+				5FB6FBA32FB3FD6100E97C06 /* CDMarkdownTable.swift in Sources */,
+				5FB6FBA42FB3FD6100E97C06 /* CDMarkdownSyntax.swift in Sources */,
+				5FB6FBA52FB3FD6100E97C06 /* CDMarkdownCodeEscaping.swift in Sources */,
+				5F4315BF2FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */,
+				5FB6FBA62FB3FD6100E97C06 /* CDMarkdownEscaping.swift in Sources */,
+				5FB6FBA72FB3FD6100E97C06 /* CDMarkdownUnescaping.swift in Sources */,
+				5FB6FBA82FB3FD6100E97C06 /* CDColor+CDMarkdownKit.swift in Sources */,
+				5FB6FBA92FB3FD6100E97C06 /* CDFont+CDMarkdownKit.swift in Sources */,
+				5FB6FBAA2FB3FD6100E97C06 /* CDImage+CDMarkdownKit.swift in Sources */,
+				5FB6FBAB2FB3FD6100E97C06 /* Dictionary+CDMarkdownKit.swift in Sources */,
+				5FB6FBAC2FB3FD6100E97C06 /* NSAttributedString+CDMarkdownKit.swift in Sources */,
+				5FB6FBAD2FB3FD6100E97C06 /* NSMutableAttributedString+CDMarkdownKit.swift in Sources */,
+				5FB6FBAE2FB3FD6100E97C06 /* NSTextCheckingResult+CDMarkdownKit.swift in Sources */,
+				5FB6FBAF2FB3FD6100E97C06 /* NSTextStorage+CDMarkdownKit.swift in Sources */,
+				5FB6FBB02FB3FD6100E97C06 /* String+CDMarkdownKit.swift in Sources */,
+				5FB6FBB12FB3FD6100E97C06 /* CDAttributedStringKey.swift in Sources */,
+				5FB6FBB22FB3FD6100E97C06 /* CDColor.swift in Sources */,
+				5FB6FBB32FB3FD6100E97C06 /* CDFont.swift in Sources */,
+				5FB6FBB42FB3FD6100E97C06 /* CDImage.swift in Sources */,
+				5FB6FBB52FB3FD6100E97C06 /* CDMarkdownCommonElement.swift in Sources */,
+				5FB6FBB62FB3FD6100E97C06 /* CDMarkdownElement.swift in Sources */,
+				5FB6FBB72FB3FD6100E97C06 /* CDMarkdownLevelElement.swift in Sources */,
+				5FB6FBB82FB3FD6100E97C06 /* CDMarkdownLinkElement.swift in Sources */,
+				5FB6FBB92FB3FD6100E97C06 /* CDMarkdownStyle.swift in Sources */,
+				5FB6FBBA2FB3FD6100E97C06 /* CDMarkdownLabel.swift in Sources */,
+				C240D861D456B27B919434C1 /* CDMarkdownParser+Initialization.swift in Sources */,
+				BBF074EE6FEDC4AF196AEB46 /* CDMarkdownParser+Support.swift in Sources */,
+				6F27D78D7EC64E31193BEF08 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */,
+				7666BB6E3032F702B2E7FF25 /* CDMarkdownLabel+LinkInteraction.swift in Sources */,
+				5FB6FBBB2FB3FD6100E97C06 /* CDMarkdownLayoutManager.swift in Sources */,
+				5F4316A32FD280B300FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */,
+				5F4316A42FD280B400FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */,
+				5FB6FBBC2FB3FD6100E97C06 /* CDMarkdownTextView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		B2ACA0721FBF93ED00EABEF6 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				B205C6671FC129EB00E74CBA /* CDColor.swift in Sources */,
+				5FE1B0F02FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */,
+				5F4315D12FD270B200FAC621 /* CDMarkdownText.swift in Sources */,
+				5F4315D22FD270B200FAC621 /* CDMarkdownView.swift in Sources */,
+				5FE1B0F12FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */,
 				B205C66C1FC129FD00E74CBA /* CDFont.swift in Sources */,
 				B205C6711FC135DF00E74CBA /* CDImage.swift in Sources */,
 				5F0AD09621063D36007B718F /* CDImage+CDMarkdownKit.swift in Sources */,
 				B2ACA09F1FBF95A400EABEF6 /* CDMarkdownAutomaticLink.swift in Sources */,
+				5F11F4582FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */,
+				5F11F4592FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */,
+				5F11F45A2FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */,
 				B2ACA0A01FBF95A400EABEF6 /* CDMarkdownBold.swift in Sources */,
+				5F4315C42FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */,
 				B2ACA0A11FBF95A400EABEF6 /* CDMarkdownCode.swift in Sources */,
 				B2ACA0A91FBF95A400EABEF6 /* CDMarkdownCodeEscaping.swift in Sources */,
 				B2ACA0AF1FBF95A400EABEF6 /* CDMarkdownCommonElement.swift in Sources */,
 				B2ACA0B01FBF95A400EABEF6 /* CDMarkdownElement.swift in Sources */,
+				5F4315CB2FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */,
 				B2ACA0AA1FBF95A400EABEF6 /* CDMarkdownEscaping.swift in Sources */,
 				B2ACA0A21FBF95A400EABEF6 /* CDMarkdownHeader.swift in Sources */,
 				B267903B2868AC0E00DFAAA5 /* CDMarkdownKit.swift in Sources */,
 				B2CAD0A228FC20150069CA4B /* CDMarkdownStrikethrough.swift in Sources */,
+				B0D75FA8E5443E5A37C71BD9 /* CDMarkdownSwiftSyntaxLexer.swift in Sources */,
+				75F3034827CB48B5B4113C5C /* CDMarkdownSyntaxLexers.swift in Sources */,
+				0D006313B2F089D5091CB8F3 /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */,
+				8B7C7E021E2D0E0F7FEAD7A6 /* CDMarkdownSyntaxHighlighting.swift in Sources */,
 				B2ACA0A31FBF95A400EABEF6 /* CDMarkdownImage.swift in Sources */,
 				B2ACA0A41FBF95A400EABEF6 /* CDMarkdownItalic.swift in Sources */,
+				5F4315BE2FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */,
 				B29FE73D21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift in Sources */,
 				B2ACA0B41FBF95A400EABEF6 /* CDMarkdownLabel.swift in Sources */,
+				984C7894C47F56038B8811CD /* CDMarkdownParser+Initialization.swift in Sources */,
+				7BF83C8D41A077785E742AF9 /* CDMarkdownParser+Support.swift in Sources */,
+				7E40E83EB3358066EC8A45D1 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */,
+				6735AFC4DD9705C01A6F3609 /* CDMarkdownLabel+LinkInteraction.swift in Sources */,
 				B2ACA0B51FBF95A400EABEF6 /* CDMarkdownLayoutManager.swift in Sources */,
+				5F4316A52FD280B500FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */,
+				5F4316A62FD280B600FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */,
 				B2ACA0B11FBF95A400EABEF6 /* CDMarkdownLevelElement.swift in Sources */,
 				B2ACA0A51FBF95A400EABEF6 /* CDMarkdownLink.swift in Sources */,
 				B2ACA0B21FBF95A400EABEF6 /* CDMarkdownLinkElement.swift in Sources */,
 				B255AD8720D8000A00E8044D /* CDAttributedStringKey.swift in Sources */,
 				B2ACA0A61FBF95A400EABEF6 /* CDMarkdownList.swift in Sources */,
+				CD0001AA00000000000000B1 /* CDMarkdownOrderedList.swift in Sources */,
+				CD0001AA00000000000000C1 /* CDMarkdownTable.swift in Sources */,
 				B22C0E8F21B1AAD5006CE401 /* NSTextStorage+CDMarkdownKit.swift in Sources */,
 				B22C0E9421B1AD16006CE401 /* NSAttributedString+CDMarkdownKit.swift in Sources */,
 				B22C0E8721B195C4006CE401 /* NSTextCheckingResult+CDMarkdownKit.swift in Sources */,
 				B2ACA09E1FBF95A400EABEF6 /* CDMarkdownParser.swift in Sources */,
+				60C990C37C64535BFD2455E7 /* CDMarkdownParser+Dedent.swift in Sources */,
 				B2ACA0A71FBF95A400EABEF6 /* CDMarkdownQuote.swift in Sources */,
 				B2ACA0B31FBF95A400EABEF6 /* CDMarkdownStyle.swift in Sources */,
 				B2ACA0A81FBF95A400EABEF6 /* CDMarkdownSyntax.swift in Sources */,
@@ -661,34 +1092,57 @@
 			buildActionMask = 2147483647;
 			files = (
 				B205C6681FC129EB00E74CBA /* CDColor.swift in Sources */,
+				5FE1B0F22FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */,
+				5F4315D72FD270B200FAC621 /* CDMarkdownText.swift in Sources */,
+				5F4315D82FD270B200FAC621 /* CDMarkdownView.swift in Sources */,
+				5FE1B0F32FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */,
 				B205C66D1FC129FD00E74CBA /* CDFont.swift in Sources */,
 				B205C6721FC135DF00E74CBA /* CDImage.swift in Sources */,
 				5F0AD09721063D36007B718F /* CDImage+CDMarkdownKit.swift in Sources */,
 				B2ACA0B81FBF960A00EABEF6 /* CDMarkdownAutomaticLink.swift in Sources */,
+				5F11F45B2FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */,
+				5F11F45C2FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */,
+				5F11F45D2FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */,
 				B2ACA0B91FBF960A00EABEF6 /* CDMarkdownBold.swift in Sources */,
+				5F4315C62FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */,
 				B2ACA0BA1FBF960A00EABEF6 /* CDMarkdownCode.swift in Sources */,
 				B2ACA0C21FBF960A00EABEF6 /* CDMarkdownCodeEscaping.swift in Sources */,
 				B2ACA0C81FBF960A00EABEF6 /* CDMarkdownCommonElement.swift in Sources */,
 				B2ACA0C91FBF960A00EABEF6 /* CDMarkdownElement.swift in Sources */,
+				5F4315CA2FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */,
 				B2ACA0C31FBF960A00EABEF6 /* CDMarkdownEscaping.swift in Sources */,
 				B2ACA0BB1FBF960A00EABEF6 /* CDMarkdownHeader.swift in Sources */,
 				B267903C2868AC0E00DFAAA5 /* CDMarkdownKit.swift in Sources */,
 				B2CAD0A328FC20150069CA4B /* CDMarkdownStrikethrough.swift in Sources */,
+				9E8D7DAC87B00A284C1DF571 /* CDMarkdownSwiftSyntaxLexer.swift in Sources */,
+				2C1D9CCFBAA747128B58287D /* CDMarkdownSyntaxLexers.swift in Sources */,
+				BB8000E569A4A464F483072C /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */,
+				967D5DB698E572B1677E74BC /* CDMarkdownSyntaxHighlighting.swift in Sources */,
 				B2ACA0BC1FBF960A00EABEF6 /* CDMarkdownImage.swift in Sources */,
 				B2ACA0BD1FBF960A00EABEF6 /* CDMarkdownItalic.swift in Sources */,
+				5F4315C02FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */,
 				B29FE73E21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift in Sources */,
 				B2ACA0CD1FBF960A00EABEF6 /* CDMarkdownLabel.swift in Sources */,
+				1F204504C4D20AA33907C3F1 /* CDMarkdownParser+Initialization.swift in Sources */,
+				FC5A22AD0330DE921D156F88 /* CDMarkdownParser+Support.swift in Sources */,
+				B464630E3DC161451453C520 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */,
+				BB0D351F2A157DDB7B6FA647 /* CDMarkdownLabel+LinkInteraction.swift in Sources */,
 				B2ACA0CE1FBF960A00EABEF6 /* CDMarkdownLayoutManager.swift in Sources */,
+				5F4316A72FD280B700FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */,
+				5F4316A82FD280B800FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */,
 				B2ACA0CA1FBF960A00EABEF6 /* CDMarkdownLevelElement.swift in Sources */,
 				B2ACA0BE1FBF960A00EABEF6 /* CDMarkdownLink.swift in Sources */,
 				B2ACA0CB1FBF960A00EABEF6 /* CDMarkdownLinkElement.swift in Sources */,
 				B255AD8820D8000A00E8044D /* CDAttributedStringKey.swift in Sources */,
 				B2ACA0BF1FBF960A00EABEF6 /* CDMarkdownList.swift in Sources */,
+				CD0001AA00000000000000B2 /* CDMarkdownOrderedList.swift in Sources */,
+				CD0001AA00000000000000C2 /* CDMarkdownTable.swift in Sources */,
 				B22C0E9021B1AAD5006CE401 /* NSTextStorage+CDMarkdownKit.swift in Sources */,
 				B22C0E9521B1AD16006CE401 /* NSAttributedString+CDMarkdownKit.swift in Sources */,
 				B22C0E8821B195C4006CE401 /* NSTextCheckingResult+CDMarkdownKit.swift in Sources */,
 				B2ACA0C01FBF960A00EABEF6 /* CDMarkdownQuote.swift in Sources */,
 				B2ACA0B71FBF960A00EABEF6 /* CDMarkdownParser.swift in Sources */,
+				E8609B43AB7A1E7C28BCB53A /* CDMarkdownParser+Dedent.swift in Sources */,
 				B2ACA0CC1FBF960A00EABEF6 /* CDMarkdownStyle.swift in Sources */,
 				B2ACA0C11FBF960A00EABEF6 /* CDMarkdownSyntax.swift in Sources */,
 				B2ACA0CF1FBF960A00EABEF6 /* CDMarkdownTextView.swift in Sources */,
@@ -705,33 +1159,56 @@
 			buildActionMask = 2147483647;
 			files = (
 				B205C6691FC129EB00E74CBA /* CDColor.swift in Sources */,
+				5FE1B0EE2FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */,
+				5F4315D32FD270B200FAC621 /* CDMarkdownText.swift in Sources */,
+				5F4315D42FD270B200FAC621 /* CDMarkdownView.swift in Sources */,
+				5FE1B0EF2FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */,
 				B205C66E1FC129FD00E74CBA /* CDFont.swift in Sources */,
 				B205C6731FC135DF00E74CBA /* CDImage.swift in Sources */,
 				5F0AD09821063D36007B718F /* CDImage+CDMarkdownKit.swift in Sources */,
 				B2ACA0D11FBF967800EABEF6 /* CDMarkdownAutomaticLink.swift in Sources */,
+				5F11F44F2FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */,
+				5F11F4502FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */,
+				5F11F4512FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */,
 				B2ACA0D21FBF967800EABEF6 /* CDMarkdownBold.swift in Sources */,
+				5F4315C52FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */,
 				B2ACA0D31FBF967800EABEF6 /* CDMarkdownCode.swift in Sources */,
 				B2ACA0DB1FBF967800EABEF6 /* CDMarkdownCodeEscaping.swift in Sources */,
 				B2ACA0E11FBF967800EABEF6 /* CDMarkdownCommonElement.swift in Sources */,
 				B2ACA0E21FBF967800EABEF6 /* CDMarkdownElement.swift in Sources */,
+				5F4315CC2FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */,
 				B2ACA0DC1FBF967800EABEF6 /* CDMarkdownEscaping.swift in Sources */,
 				B2ACA0D41FBF967800EABEF6 /* CDMarkdownHeader.swift in Sources */,
 				B267903D2868AC0E00DFAAA5 /* CDMarkdownKit.swift in Sources */,
 				B2CAD0A428FC20150069CA4B /* CDMarkdownStrikethrough.swift in Sources */,
+				113254B9E90C54E5884E8B38 /* CDMarkdownSwiftSyntaxLexer.swift in Sources */,
+				6E55FBE806D64503A1502CF4 /* CDMarkdownSyntaxLexers.swift in Sources */,
+				9A2D0939E6315F37625FE2E8 /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */,
+				42F5FA3CADE06569D9BB1C12 /* CDMarkdownSyntaxHighlighting.swift in Sources */,
 				B2ACA0D51FBF967800EABEF6 /* CDMarkdownImage.swift in Sources */,
 				B2ACA0D61FBF967800EABEF6 /* CDMarkdownItalic.swift in Sources */,
+				5F4315BD2FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */,
 				B29FE73F21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift in Sources */,
 				B2ACA0E61FBF967800EABEF6 /* CDMarkdownLabel.swift in Sources */,
+				2B50B46D87DF8B4E5938801B /* CDMarkdownParser+Initialization.swift in Sources */,
+				BF2FC2623D3E222914E132B3 /* CDMarkdownParser+Support.swift in Sources */,
+				8F426B16098E2930F344CB69 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */,
+				0C13A4DF90F758B9E5FA96AF /* CDMarkdownLabel+LinkInteraction.swift in Sources */,
 				B2ACA0E71FBF967800EABEF6 /* CDMarkdownLayoutManager.swift in Sources */,
+				5F4316A92FD280B900FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */,
+				5F4316AA2FD280BA00FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */,
 				B2ACA0E31FBF967800EABEF6 /* CDMarkdownLevelElement.swift in Sources */,
 				B2ACA0D71FBF967800EABEF6 /* CDMarkdownLink.swift in Sources */,
 				B2ACA0E41FBF967800EABEF6 /* CDMarkdownLinkElement.swift in Sources */,
 				B255AD8920D8000A00E8044D /* CDAttributedStringKey.swift in Sources */,
 				B2ACA0D81FBF967800EABEF6 /* CDMarkdownList.swift in Sources */,
+				CD0001AA00000000000000B3 /* CDMarkdownOrderedList.swift in Sources */,
+				CD0001AA00000000000000C3 /* CDMarkdownTable.swift in Sources */,
 				B22C0E9121B1AAD5006CE401 /* NSTextStorage+CDMarkdownKit.swift in Sources */,
 				B22C0E9621B1AD16006CE401 /* NSAttributedString+CDMarkdownKit.swift in Sources */,
 				B22C0E8921B195C4006CE401 /* NSTextCheckingResult+CDMarkdownKit.swift in Sources */,
 				B2ACA0D01FBF967800EABEF6 /* CDMarkdownParser.swift in Sources */,
+				C9BE6B0E84B3F7CEBC492319 /* CDMarkdownParser+Dedent.swift in Sources */,
 				B2ACA0D91FBF967800EABEF6 /* CDMarkdownQuote.swift in Sources */,
 				B2ACA0E51FBF967800EABEF6 /* CDMarkdownStyle.swift in Sources */,
 				B2ACA0DA1FBF967800EABEF6 /* CDMarkdownSyntax.swift in Sources */,
@@ -749,34 +1226,57 @@
 			buildActionMask = 2147483647;
 			files = (
 				B205C6661FC129EB00E74CBA /* CDColor.swift in Sources */,
+				5FE1B0F62FCBD76600D912E9 /* CDMarkdownHorizontalRule.swift in Sources */,
+				5F4315D52FD270B200FAC621 /* CDMarkdownText.swift in Sources */,
+				5F4315D62FD270B200FAC621 /* CDMarkdownView.swift in Sources */,
+				5FE1B0F72FCBD76600D912E9 /* CDMarkdownTaskList.swift in Sources */,
 				B205C66B1FC129FC00E74CBA /* CDFont.swift in Sources */,
 				B205C6701FC135DF00E74CBA /* CDImage.swift in Sources */,
 				5F0AD09521063D36007B718F /* CDImage+CDMarkdownKit.swift in Sources */,
 				B2B366241F324DE90078B962 /* CDMarkdownAutomaticLink.swift in Sources */,
+				5F11F4552FCC6707003A1AFB /* CDMarkdownNSTextView.swift in Sources */,
+				5F11F4562FCC6707003A1AFB /* CDMarkdownNSLayoutManager.swift in Sources */,
+				5F11F4572FCC6707003A1AFB /* CDMarkdownNSLabel.swift in Sources */,
 				B2B366251F324DE90078B962 /* CDMarkdownBold.swift in Sources */,
+				5F4315C22FD2707C00FAC621 /* CDMarkdownEnvironmentKey.swift in Sources */,
 				B2B366261F324DE90078B962 /* CDMarkdownCode.swift in Sources */,
 				B2B3662B1F324DE90078B962 /* CDMarkdownCodeEscaping.swift in Sources */,
 				B2B3662C1F324DE90078B962 /* CDMarkdownCommonElement.swift in Sources */,
 				B2B3662D1F324DE90078B962 /* CDMarkdownElement.swift in Sources */,
+				5F4315C82FD2709600FAC621 /* CDMarkdownTheme.swift in Sources */,
 				B2B3662E1F324DE90078B962 /* CDMarkdownEscaping.swift in Sources */,
 				B2B366271F324DE90078B962 /* CDMarkdownHeader.swift in Sources */,
 				B267903A2868AC0E00DFAAA5 /* CDMarkdownKit.swift in Sources */,
 				B2CAD0A128FC20150069CA4B /* CDMarkdownStrikethrough.swift in Sources */,
+				6140483B1635EFF5CB387254 /* CDMarkdownSwiftSyntaxLexer.swift in Sources */,
+				16CD9F28BD114DA7899444C3 /* CDMarkdownSyntaxLexers.swift in Sources */,
+				13B46ACF2A44509C8B9F121A /* CDMarkdownDefaultSyntaxHighlighter.swift in Sources */,
+				19E3F48236F783252DD0F026 /* CDMarkdownSyntaxHighlighting.swift in Sources */,
 				B2B366201F324DE90078B962 /* CDMarkdownImage.swift in Sources */,
 				B2B366281F324DE90078B962 /* CDMarkdownItalic.swift in Sources */,
+				5F4315BC2FD2705900FAC621 /* CDMarkdownLinkReference.swift in Sources */,
 				B29FE73C21AF01B6009A4BC1 /* Dictionary+CDMarkdownKit.swift in Sources */,
 				B2B366231F324DE90078B962 /* CDMarkdownLabel.swift in Sources */,
+				B0AB514E6D72DD9A449FB6F9 /* CDMarkdownParser+Initialization.swift in Sources */,
+				71A0054B789C220FCF23AC47 /* CDMarkdownParser+Support.swift in Sources */,
+				B8CF1345565264AD02098092 /* CDMarkdownLabel+TextKitConfiguration.swift in Sources */,
+				48A3312276CE89C0EF833873 /* CDMarkdownLabel+LinkInteraction.swift in Sources */,
 				B2B3662F1F324DE90078B962 /* CDMarkdownLayoutManager.swift in Sources */,
+				5F4316AB2FD280BB00FAC621 /* CDMarkdownTextLayoutFragment.swift in Sources */,
+				5F4316AC2FD280BC00FAC621 /* CDMarkdownTextLayoutManager.swift in Sources */,
 				B2B366301F324DE90078B962 /* CDMarkdownLevelElement.swift in Sources */,
 				B2B366211F324DE90078B962 /* CDMarkdownLink.swift in Sources */,
 				B2B366311F324DE90078B962 /* CDMarkdownLinkElement.swift in Sources */,
 				B255AD8620D8000A00E8044D /* CDAttributedStringKey.swift in Sources */,
 				B2B366291F324DE90078B962 /* CDMarkdownList.swift in Sources */,
+				CD0001AA00000000000000B4 /* CDMarkdownOrderedList.swift in Sources */,
+				CD0001AA00000000000000C4 /* CDMarkdownTable.swift in Sources */,
 				B22C0E8E21B1AAD5006CE401 /* NSTextStorage+CDMarkdownKit.swift in Sources */,
 				B22C0E9321B1AD16006CE401 /* NSAttributedString+CDMarkdownKit.swift in Sources */,
 				B22C0E8621B195C4006CE401 /* NSTextCheckingResult+CDMarkdownKit.swift in Sources */,
 				B2B366321F324DE90078B962 /* CDMarkdownQuote.swift in Sources */,
 				B2B366221F324DE90078B962 /* CDMarkdownParser.swift in Sources */,
+				AB758E9B73CE09C9A6201AB8 /* CDMarkdownParser+Dedent.swift in Sources */,
 				B2B366331F324DE90078B962 /* CDMarkdownStyle.swift in Sources */,
 				B2B366341F324DE90078B962 /* CDMarkdownSyntax.swift in Sources */,
 				B2B3662A1F324DE90078B962 /* CDMarkdownTextView.swift in Sources */,
@@ -791,6 +1291,110 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
+		5FB6FB922FB3FCA500E97C06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 5.1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.christopherdehaan.CDMarkdownKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = xros;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Debug;
+		};
+		5FB6FB932FB3FCA500E97C06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 5.1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.christopherdehaan.CDMarkdownKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = xros;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Release;
+		};
 		B2ACA07D1FBF93ED00EABEF6 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -805,6 +1409,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
 			};
@@ -824,6 +1429,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
 			};
@@ -832,6 +1438,7 @@
 		B2ACA08A1FBF940700EABEF6 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -841,14 +1448,17 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				SDKROOT = appletvos;
 				SKIP_INSTALL = YES;
+				TVOS_DEPLOYMENT_TARGET = 13.0;
 			};
 			name = Debug;
 		};
 		B2ACA08B1FBF940700EABEF6 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -858,14 +1468,17 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				SDKROOT = appletvos;
 				SKIP_INSTALL = YES;
+				TVOS_DEPLOYMENT_TARGET = 13.0;
 			};
 			name = Release;
 		};
 		B2ACA0971FBF941B00EABEF6 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -875,15 +1488,18 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.christopherdehaan.CDMarkdownKit;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 6.0;
 			};
 			name = Debug;
 		};
 		B2ACA0981FBF941B00EABEF6 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -893,9 +1509,11 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.christopherdehaan.CDMarkdownKit;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 6.0;
 			};
 			name = Release;
 		};
@@ -937,6 +1555,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -953,19 +1572,20 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				INFOPLIST_FILE = Source/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				MACOSX_DEPLOYMENT_TARGET = 10.12;
-				MARKETING_VERSION = 2.5.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MARKETING_VERSION = 5.1.0;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.christopherdehaan.CDMarkdownKit;
 				PRODUCT_NAME = CDMarkdownKit;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Off;
 				SWIFT_VERSION = 5.0;
-				TVOS_DEPLOYMENT_TARGET = 10.0;
+				TVOS_DEPLOYMENT_TARGET = 13.0;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
-				WATCHOS_DEPLOYMENT_TARGET = 3.0;
+				WATCHOS_DEPLOYMENT_TARGET = 6.0;
 			};
 			name = Debug;
 		};
@@ -1007,6 +1627,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
@@ -1017,35 +1638,39 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				INFOPLIST_FILE = Source/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				MACOSX_DEPLOYMENT_TARGET = 10.12;
-				MARKETING_VERSION = 2.5.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MARKETING_VERSION = 5.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.christopherdehaan.CDMarkdownKit;
 				PRODUCT_NAME = CDMarkdownKit;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Off;
 				SWIFT_VERSION = 5.0;
-				TVOS_DEPLOYMENT_TARGET = 10.0;
+				TVOS_DEPLOYMENT_TARGET = 13.0;
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
-				WATCHOS_DEPLOYMENT_TARGET = 3.0;
+				WATCHOS_DEPLOYMENT_TARGET = 6.0;
 			};
 			name = Release;
 		};
 		B2B365C01F3245800078B962 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1055,15 +1680,18 @@
 		B2B365C11F3245800078B962 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1073,6 +1701,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		5FB6FB942FB3FCA500E97C06 /* Build configuration list for PBXNativeTarget "CDMarkdownKit visionOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5FB6FB922FB3FCA500E97C06 /* Debug */,
+				5FB6FB932FB3FCA500E97C06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		B2ACA07C1FBF93ED00EABEF6 /* Build configuration list for PBXNativeTarget "CDMarkdownKit macOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

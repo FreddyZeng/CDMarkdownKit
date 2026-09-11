@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 11/7/16.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,36 +25,38 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
 #endif
 
+@MainActor
 open class CDMarkdownEscaping: CDMarkdownElement {
 
     fileprivate static let regex = "\\\\."
 
     open var regex: String {
-        return CDMarkdownEscaping.regex
+        CDMarkdownEscaping.regex
     }
 
     open func regularExpression() throws -> NSRegularExpression {
-        return try NSRegularExpression(pattern: regex,
-                                       options: .dotMatchesLineSeparators)
+        try NSRegularExpression(pattern: regex,
+                                options: .dotMatchesLineSeparators)
     }
 
     open func match(_ match: NSTextCheckingResult,
                     attributedString: NSMutableAttributedString) {
-        let range = NSRange(location: match.range.location + 1,
-                            length: 1)
-        // escape one character
-        let matchString = attributedString.attributedSubstring(from: range).string
-        if let escapedString = [UInt16](matchString.utf16).first
-            .flatMap({ (value: UInt16) -> String in String(format: "%04x",
-                                                           value) }) {
-            attributedString.replaceCharacters(in: range,
-                                               with: escapedString)
-        }
+        // The escaped character may be a single UTF-16 unit or a surrogate pair (e.g. most
+        // emoji); replace the whole match (backslash + character) with one "\xxxx" group per
+        // UTF-16 unit so CDMarkdownUnescaping can decode multi-unit characters together.
+        let characterRange = NSRange(location: match.range.location + 1,
+                                     length: match.range.length - 1)
+        let matchString = attributedString.attributedSubstring(from: characterRange).string
+        let escapedString = matchString.utf16.map { unit -> String in
+            "\\" + String(format: "%04x", unit)
+        }.joined()
+        attributedString.replaceCharacters(in: match.range,
+                                           with: escapedString)
     }
 }

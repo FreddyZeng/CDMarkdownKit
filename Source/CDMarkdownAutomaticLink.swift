@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 11/7/16.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,19 +25,26 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
 #endif
 
+/// Detects and renders bare URLs as clickable links without Markdown syntax.
+@MainActor
 open class CDMarkdownAutomaticLink: CDMarkdownLink {
 
-    open override func regularExpression() throws -> NSRegularExpression {
-        return try NSDataDetector(types: NSTextCheckingResult.CheckingType.link.rawValue)
+    /// Automatically detects URLs using NSDataDetector.
+    override open func regularExpression() throws -> NSRegularExpression {
+        #if os(watchOS)
+            return try NSRegularExpression(pattern: "(?!)", options: [])
+        #else
+            return try NSDataDetector(types: NSTextCheckingResult.CheckingType.link.rawValue)
+        #endif
     }
 
-    open override func match(_ match: NSTextCheckingResult,
+    override open func match(_ match: NSTextCheckingResult,
                              attributedString: NSMutableAttributedString) {
         let linkURLString = attributedString.attributedSubstring(from: match.range).string
         formatText(attributedString,

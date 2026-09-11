@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 11/28/18.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,7 +25,7 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
@@ -54,7 +54,11 @@ internal extension Dictionary where Key == CDAttributedStringKey {
     }
 
     mutating func addStrikethroughStyle(_ strikethroughStyle: NSUnderlineStyle) {
-        self[NSAttributedString.Key.strikethroughStyle] = strikethroughStyle.rawValue as? Value
+        guard let value = strikethroughStyle.rawValue as? Value else {
+            assertionFailure("addStrikethroughStyle: Int rawValue could not bridge to \(Value.self)")
+            return
+        }
+        self[NSAttributedString.Key.strikethroughStyle] = value
     }
 
     mutating func addUnderlineColor(_ underlineColor: Value) {
@@ -62,6 +66,10 @@ internal extension Dictionary where Key == CDAttributedStringKey {
     }
 
     mutating func addUnderlineStyle(_ underlineStyle: NSUnderlineStyle) {
-      self[NSAttributedString.Key.underlineStyle] = underlineStyle.rawValue as? Value
+        guard let value = underlineStyle.rawValue as? Value else {
+            assertionFailure("addUnderlineStyle: Int rawValue could not bridge to \(Value.self)")
+            return
+        }
+        self[NSAttributedString.Key.underlineStyle] = value
     }
 }

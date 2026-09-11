@@ -4,7 +4,7 @@
 //
 //  Created by Christopher de Haan on 11/30/18.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,23 +25,23 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
 #endif
 
-#if os(iOS) || os(tvOS)
+#if os(iOS) || os(tvOS) || os(visionOS)
 
-internal extension NSTextStorage {
+    internal extension NSTextStorage {
 
-    func linkAttribute(at location: Int,
-                       effectiveRange range: NSRangePointer?) -> Any? {
-        return self.attribute(NSAttributedString.Key.link,
-                              at: location,
-                              effectiveRange: range)
+        func linkAttribute(at location: Int,
+                           effectiveRange range: NSRangePointer?) -> Any? {
+            self.attribute(NSAttributedString.Key.link,
+                           at: location,
+                           effectiveRange: range)
 
+        }
     }
-}
 
 #endif

@@ -1,10 +1,10 @@
 //
-//  UIColor+CDMarkdownKit.swift
+//  CDColor+CDMarkdownKit.swift
 //  CDMarkdownKit
 //
 //  Created by Christopher de Haann on 12/12/16.
 //
-//  Copyright © 2016-2022 Christopher de Haan <contact@christopherdehaan.me>
+//  Copyright © 2016-2026 Christopher de Haan <contact@christopherdehaan.me>
 //
 //  Permission is hereby granted, free of charge, to any person obtaining a copy
 //  of this software and associated documentation files (the "Software"), to deal
@@ -25,40 +25,52 @@
 //  THE SOFTWARE.
 //
 
-#if os(iOS) || os(tvOS) || os(watchOS)
+#if os(iOS) || os(tvOS) || os(watchOS) || os(visionOS)
     import UIKit
 #elseif os(macOS)
     import Cocoa
 #endif
 
+#if os(macOS)
+    public extension CDColor {
+        /// The primary label color, adapts to light and dark mode.
+        static var label: CDColor { NSColor.labelColor }
+    }
+#elseif os(watchOS)
+    public extension CDColor {
+        /// The primary label color. watchOS is dark-first; white is the standard text color.
+        static var label: CDColor { .white }
+    }
+#endif
+
 public extension CDColor {
 
     static func codeTextRed() -> CDColor {
-        return CDColor(red: 189/255.0,
-                       green: 0/255.0,
-                       blue: 58/255.0,
-                       alpha: 1.0)
+        CDColor(red: 189 / 255.0,
+                green: 0 / 255.0,
+                blue: 58 / 255.0,
+                alpha: 1.0)
     }
 
     static func codeBackgroundRed() -> CDColor {
-        return CDColor(red: 247/255.0,
-                       green: 238/255.0,
-                       blue: 241/255.0,
-                       alpha: 1.0)
+        CDColor(red: 247 / 255.0,
+                green: 238 / 255.0,
+                blue: 241 / 255.0,
+                alpha: 1.0)
     }
 
     static func syntaxTextGray() -> CDColor {
-        return CDColor(red: 57/255.0,
-                       green: 57/255.0,
-                       blue: 57/255.0,
-                       alpha: 1.0)
+        CDColor(red: 57 / 255.0,
+                green: 57 / 255.0,
+                blue: 57 / 255.0,
+                alpha: 1.0)
     }
 
     static func syntaxBackgroundGray() -> CDColor {
-        return CDColor(red: 235/255.0,
-                       green: 235/255.0,
-                       blue: 235/255.0,
-                       alpha: 1.0)
+        CDColor(red: 235 / 255.0,
+                green: 235 / 255.0,
+                blue: 235 / 255.0,
+                alpha: 1.0)
     }
 
     func isEqualTo(otherColor: CDColor) -> Bool {
@@ -67,14 +79,17 @@ public extension CDColor {
         }
 
         let colorSpaceRGB = CGColorSpaceCreateDeviceRGB()
-        let convertColorToRGBSpace: ((_ color: CDColor) -> CDColor?) = { (color) -> CDColor? in
+        let convertColorToRGBSpace: ((_ color: CDColor) -> CDColor?) = { color -> CDColor? in
             if color.cgColor.colorSpace?.model == CGColorSpaceModel.monochrome {
-                let oldComponents = color.cgColor.components
-                let components: [CGFloat] = [oldComponents![0], oldComponents![0], oldComponents![0], oldComponents![1]]
-                let colorRef = CGColor(colorSpace: colorSpaceRGB,
-                                       components: components)
-                let colorOut = CDColor(cgColor: colorRef!)
-                return colorOut
+                // Defensive: no known documented CGColor API produces a monochrome
+                // color with fewer than 2 components, but a force-unwrap here would
+                // crash with no fallback if one ever did.
+                guard let oldComponents = color.cgColor.components,
+                      oldComponents.count >= 2 else { return nil }
+                let components: [CGFloat] = [oldComponents[0], oldComponents[0], oldComponents[0], oldComponents[1]]
+                guard let colorRef = CGColor(colorSpace: colorSpaceRGB,
+                                             components: components) else { return nil }
+                return CDColor(cgColor: colorRef)
             } else {
                 return color
             }
@@ -83,8 +98,8 @@ public extension CDColor {
         let selfColor = convertColorToRGBSpace(self)
         let otherColor = convertColorToRGBSpace(otherColor)
 
-        if let selfColor = selfColor,
-            let otherColor = otherColor {
+        if let selfColor,
+           let otherColor {
             return selfColor.isEqual(otherColor)
         } else {
             return false
